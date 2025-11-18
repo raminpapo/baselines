@@ -1,0 +1,74 @@
+============================================================
+World's Best Repo Book Generator
+============================================================
+Repository: /home/user/baselines
+Output: /home/user/baselines/docs
+============================================================
+
+Step 1: Bootstrap
+  Repo fingerprint: ea25b9e8b234
+  Commit SHA: ea25b9e8b234e6ee1bca43083f8f3cf974143998
+
+Step 2: Scan Repository
+Scanning repository...
+Scanned 198 files:
+  - Text files: 170
+  - Binary files: 28
+  - Skipped files: 0
+
+Step 3: Process Text Files
+  Processing 1/170: .benchmark_pattern
+  Processing 10/170: setup.py
+  Processing 20/170: baselines/ppo2/model.py
+  Processing 30/170: baselines/ddpg/models.py
+  Processing 40/170: baselines/deepq/experiments/enjoy_mountaincar.py
+  Processing 50/170: baselines/acer/policies.py
+  Processing 60/170: baselines/common/misc_util.py
+  Processing 70/170: baselines/common/mpi_adam_optimizer.py
+  Processing 80/170: baselines/common/models.py
+  Processing 90/170: baselines/common/vec_env/vec_frame_stack.py
+  Processing 100/170: baselines/common/tests/test_serialization.py
+  Processing 110/170: baselines/common/tests/envs/identity_env_test.py
+  Processing 120/170: baselines/her/her_sampler.py
+  Processing 130/170: baselines/bench/benchmarks.py
+  Processing 140/170: baselines/acktr/kfac.py
+  Processing 150/170: baselines/a2c/a2c.py
+  Processing 160/170: baselines/gail/mlp_policy.py
+  Processing 170/170: baselines/trpo_mpi/__init__.py
+  Completed 170 files
+
+Step 4: Process Folders
+Generating folder documentation...
+
+Step 5: Generate Global Indices
+Generating global keywords index...
+Generating global index...
+
+Step 6: Generate Comprehensive Book
+Generating comprehensive book...
+
+Step 7: Generate Verification Report
+Generating verification report...
+
+Step 8: Generate Manifest
+Generating manifest...
+
+Step 9: Generate README
+Generating docs README...
+
+============================================================
+Documentation Generation Complete!
+============================================================
+
+============================================================
+SUMMARY
+============================================================
+{
+  "repo_source": "/home/user/baselines",
+  "repo_fingerprint": "ea25b9e8b234",
+  "files_scanned": 198,
+  "docs_created": 411,
+  "words_estimated": 621501,
+  "bytes_written": 3107505,
+  "errors": []
+}

@@ -1,0 +1,1414 @@
+{
+  "generator_version": "1.0.0",
+  "repo_name": "baselines",
+  "repo_source": "/home/user/baselines",
+  "repo_fingerprint": "ea25b9e8b234",
+  "commit_sha": "ea25b9e8b234e6ee1bca43083f8f3cf974143998",
+  "generation_timestamp": "2025-11-18T22:41:00.739780Z",
+  "files_scanned": 198,
+  "docs_created": 410,
+  "bytes_written": 3104905,
+  "file_map": {
+    ".benchmark_pattern": {
+      "type": "text",
+      "size": 1,
+      "path": "/home/user/baselines/.benchmark_pattern"
+    },
+    "README.md": {
+      "type": "text",
+      "size": 8617,
+      "path": "/home/user/baselines/README.md"
+    },
+    ".gitignore": {
+      "type": "text",
+      "size": 283,
+      "path": "/home/user/baselines/.gitignore"
+    },
+    "setup.cfg": {
+      "type": "text",
+      "size": 93,
+      "path": "/home/user/baselines/setup.cfg"
+    },
+    "benchmarks_mujoco1M.htm": {
+      "type": "text",
+      "size": 156678,
+      "path": "/home/user/baselines/benchmarks_mujoco1M.htm"
+    },
+    "benchmarks_atari10M.htm": {
+      "type": "text",
+      "size": 435962,
+      "path": "/home/user/baselines/benchmarks_atari10M.htm"
+    },
+    "LICENSE": {
+      "type": "text",
+      "size": 1087,
+      "path": "/home/user/baselines/LICENSE"
+    },
+    ".travis.yml": {
+      "type": "text",
+      "size": 243,
+      "path": "/home/user/baselines/.travis.yml"
+    },
+    "Dockerfile": {
+      "type": "text",
+      "size": 465,
+      "path": "/home/user/baselines/Dockerfile"
+    },
+    "setup.py": {
+      "type": "text",
+      "size": 1670,
+      "path": "/home/user/baselines/setup.py"
+    },
+    "data/cartpole.gif": {
+      "type": "binary",
+      "size": 334931,
+      "path": "/home/user/baselines/data/cartpole.gif"
+    },
+    "data/fetchPickAndPlaceContrast.png": {
+      "type": "binary",
+      "size": 69945,
+      "path": "/home/user/baselines/data/fetchPickAndPlaceContrast.png"
+    },
+    "data/logo.jpg": {
+      "type": "binary",
+      "size": 121633,
+      "path": "/home/user/baselines/data/logo.jpg"
+    },
+    "baselines/results_plotter.py": {
+      "type": "text",
+      "size": 3455,
+      "path": "/home/user/baselines/baselines/results_plotter.py"
+    },
+    "baselines/logger.py": {
+      "type": "text",
+      "size": 14802,
+      "path": "/home/user/baselines/baselines/logger.py"
+    },
+    "baselines/run.py": {
+      "type": "text",
+      "size": 7388,
+      "path": "/home/user/baselines/baselines/run.py"
+    },
+    "baselines/__init__.py": {
+      "type": "text",
+      "size": 0,
+      "path": "/home/user/baselines/baselines/__init__.py"
+    },
+    "baselines/ppo2/test_microbatches.py": {
+      "type": "text",
+      "size": 1152,
+      "path": "/home/user/baselines/baselines/ppo2/test_microbatches.py"
+    },
+    "baselines/ppo2/README.md": {
+      "type": "text",
+      "size": 504,
+      "path": "/home/user/baselines/baselines/ppo2/README.md"
+    },
+    "baselines/ppo2/microbatched_model.py": {
+      "type": "text",
+      "size": 3241,
+      "path": "/home/user/baselines/baselines/ppo2/microbatched_model.py"
+    },
+    "baselines/ppo2/defaults.py": {
+      "type": "text",
+      "size": 518,
+      "path": "/home/user/baselines/baselines/ppo2/defaults.py"
+    },
+    "baselines/ppo2/ppo2.py": {
+      "type": "text",
+      "size": 10229,
+      "path": "/home/user/baselines/baselines/ppo2/ppo2.py"
+    },
+    "baselines/ppo2/model.py": {
+      "type": "text",
+      "size": 6054,
+      "path": "/home/user/baselines/baselines/ppo2/model.py"
+    },
+    "baselines/ppo2/__init__.py": {
+      "type": "text",
+      "size": 0,
+      "path": "/home/user/baselines/baselines/ppo2/__init__.py"
+    },
+    "baselines/ppo2/runner.py": {
+      "type": "text",
+      "size": 3194,
+      "path": "/home/user/baselines/baselines/ppo2/runner.py"
+    },
+    "baselines/ddpg/ddpg_learner.py": {
+      "type": "text",
+      "size": 17731,
+      "path": "/home/user/baselines/baselines/ddpg/ddpg_learner.py"
+    },
+    "baselines/ddpg/memory.py": {
+      "type": "text",
+      "size": 2708,
+      "path": "/home/user/baselines/baselines/ddpg/memory.py"
+    },
+    "baselines/ddpg/test_smoke.py": {
+      "type": "text",
+      "size": 413,
+      "path": "/home/user/baselines/baselines/ddpg/test_smoke.py"
+    },
+    "baselines/ddpg/README.md": {
+      "type": "text",
+      "size": 330,
+      "path": "/home/user/baselines/baselines/ddpg/README.md"
+    },
+    "baselines/ddpg/noise.py": {
+      "type": "text",
+      "size": 2162,
+      "path": "/home/user/baselines/baselines/ddpg/noise.py"
+    },
+    "baselines/ddpg/ddpg.py": {
+      "type": "text",
+      "size": 11283,
+      "path": "/home/user/baselines/baselines/ddpg/ddpg.py"
+    },
+    "baselines/ddpg/__init__.py": {
+      "type": "text",
+      "size": 0,
+      "path": "/home/user/baselines/baselines/ddpg/__init__.py"
+    },
+    "baselines/ddpg/models.py": {
+      "type": "text",
+      "size": 1941,
+      "path": "/home/user/baselines/baselines/ddpg/models.py"
+    },
+    "baselines/deepq/README.md": {
+      "type": "text",
+      "size": 1604,
+      "path": "/home/user/baselines/baselines/deepq/README.md"
+    },
+    "baselines/deepq/defaults.py": {
+      "type": "text",
+      "size": 480,
+      "path": "/home/user/baselines/baselines/deepq/defaults.py"
+    },
+    "baselines/deepq/build_graph.py": {
+      "type": "text",
+      "size": 20635,
+      "path": "/home/user/baselines/baselines/deepq/build_graph.py"
+    },
+    "baselines/deepq/utils.py": {
+      "type": "text",
+      "size": 1885,
+      "path": "/home/user/baselines/baselines/deepq/utils.py"
+    },
+    "baselines/deepq/deepq.py": {
+      "type": "text",
+      "size": 13125,
+      "path": "/home/user/baselines/baselines/deepq/deepq.py"
+    },
+    "baselines/deepq/__init__.py": {
+      "type": "text",
+      "size": 409,
+      "path": "/home/user/baselines/baselines/deepq/__init__.py"
+    },
+    "baselines/deepq/models.py": {
+      "type": "text",
+      "size": 2194,
+      "path": "/home/user/baselines/baselines/deepq/models.py"
+    },
+    "baselines/deepq/replay_buffer.py": {
+      "type": "text",
+      "size": 6475,
+      "path": "/home/user/baselines/baselines/deepq/replay_buffer.py"
+    },
+    "baselines/deepq/experiments/train_mountaincar.py": {
+      "type": "text",
+      "size": 616,
+      "path": "/home/user/baselines/baselines/deepq/experiments/train_mountaincar.py"
+    },
+    "baselines/deepq/experiments/enjoy_mountaincar.py": {
+      "type": "text",
+      "size": 600,
+      "path": "/home/user/baselines/baselines/deepq/experiments/enjoy_mountaincar.py"
+    },
+    "baselines/deepq/experiments/train_pong.py": {
+      "type": "text",
+      "size": 817,
+      "path": "/home/user/baselines/baselines/deepq/experiments/train_pong.py"
+    },
+    "baselines/deepq/experiments/custom_cartpole.py": {
+      "type": "text",
+      "size": 3358,
+      "path": "/home/user/baselines/baselines/deepq/experiments/custom_cartpole.py"
+    },
+    "baselines/deepq/experiments/enjoy_cartpole.py": {
+      "type": "text",
+      "size": 486,
+      "path": "/home/user/baselines/baselines/deepq/experiments/enjoy_cartpole.py"
+    },
+    "baselines/deepq/experiments/train_cartpole.py": {
+      "type": "text",
+      "size": 646,
+      "path": "/home/user/baselines/baselines/deepq/experiments/train_cartpole.py"
+    },
+    "baselines/deepq/experiments/enjoy_pong.py": {
+      "type": "text",
+      "size": 625,
+      "path": "/home/user/baselines/baselines/deepq/experiments/enjoy_pong.py"
+    },
+    "baselines/deepq/experiments/__init__.py": {
+      "type": "text",
+      "size": 0,
+      "path": "/home/user/baselines/baselines/deepq/experiments/__init__.py"
+    },
+    "baselines/acer/README.md": {
+      "type": "text",
+      "size": 301,
+      "path": "/home/user/baselines/baselines/acer/README.md"
+    },
+    "baselines/acer/defaults.py": {
+      "type": "text",
+      "size": 66,
+      "path": "/home/user/baselines/baselines/acer/defaults.py"
+    },
+    "baselines/acer/buffer.py": {
+      "type": "text",
+      "size": 5881,
+      "path": "/home/user/baselines/baselines/acer/buffer.py"
+    },
+    "baselines/acer/policies.py": {
+      "type": "text",
+      "size": 2807,
+      "path": "/home/user/baselines/baselines/acer/policies.py"
+    },
+    "baselines/acer/__init__.py": {
+      "type": "text",
+      "size": 0,
+      "path": "/home/user/baselines/baselines/acer/__init__.py"
+    },
+    "baselines/acer/acer.py": {
+      "type": "text",
+      "size": 18596,
+      "path": "/home/user/baselines/baselines/acer/acer.py"
+    },
+    "baselines/acer/runner.py": {
+      "type": "text",
+      "size": 2689,
+      "path": "/home/user/baselines/baselines/acer/runner.py"
+    },
+    "baselines/common/mpi_adam.py": {
+      "type": "text",
+      "size": 3296,
+      "path": "/home/user/baselines/baselines/common/mpi_adam.py"
+    },
+    "baselines/common/retro_wrappers.py": {
+      "type": "text",
+      "size": 9752,
+      "path": "/home/user/baselines/baselines/common/retro_wrappers.py"
+    },
+    "baselines/common/schedules.py": {
+      "type": "text",
+      "size": 3702,
+      "path": "/home/user/baselines/baselines/common/schedules.py"
+    },
+    "baselines/common/math_util.py": {
+      "type": "text",
+      "size": 2094,
+      "path": "/home/user/baselines/baselines/common/math_util.py"
+    },
+    "baselines/common/plot_util.py": {
+      "type": "text",
+      "size": 18930,
+      "path": "/home/user/baselines/baselines/common/plot_util.py"
+    },
+    "baselines/common/cmd_util.py": {
+      "type": "text",
+      "size": 7922,
+      "path": "/home/user/baselines/baselines/common/cmd_util.py"
+    },
+    "baselines/common/misc_util.py": {
+      "type": "text",
+      "size": 7166,
+      "path": "/home/user/baselines/baselines/common/misc_util.py"
+    },
+    "baselines/common/tile_images.py": {
+      "type": "text",
+      "size": 763,
+      "path": "/home/user/baselines/baselines/common/tile_images.py"
+    },
+    "baselines/common/mpi_util.py": {
+      "type": "text",
+      "size": 4259,
+      "path": "/home/user/baselines/baselines/common/mpi_util.py"
+    },
+    "baselines/common/wrappers.py": {
+      "type": "text",
+      "size": 946,
+      "path": "/home/user/baselines/baselines/common/wrappers.py"
+    },
+    "baselines/common/dataset.py": {
+      "type": "text",
+      "size": 2132,
+      "path": "/home/user/baselines/baselines/common/dataset.py"
+    },
+    "baselines/common/mpi_fork.py": {
+      "type": "text",
+      "size": 667,
+      "path": "/home/user/baselines/baselines/common/mpi_fork.py"
+    },
+    "baselines/common/mpi_moments.py": {
+      "type": "text",
+      "size": 2018,
+      "path": "/home/user/baselines/baselines/common/mpi_moments.py"
+    },
+    "baselines/common/segment_tree.py": {
+      "type": "text",
+      "size": 4899,
+      "path": "/home/user/baselines/baselines/common/segment_tree.py"
+    },
+    "baselines/common/distributions.py": {
+      "type": "text",
+      "size": 13595,
+      "path": "/home/user/baselines/baselines/common/distributions.py"
+    },
+    "baselines/common/policies.py": {
+      "type": "text",
+      "size": 6652,
+      "path": "/home/user/baselines/baselines/common/policies.py"
+    },
+    "baselines/common/mpi_adam_optimizer.py": {
+      "type": "text",
+      "size": 3976,
+      "path": "/home/user/baselines/baselines/common/mpi_adam_optimizer.py"
+    },
+    "baselines/common/console_util.py": {
+      "type": "text",
+      "size": 2179,
+      "path": "/home/user/baselines/baselines/common/console_util.py"
+    },
+    "baselines/common/test_mpi_util.py": {
+      "type": "text",
+      "size": 986,
+      "path": "/home/user/baselines/baselines/common/test_mpi_util.py"
+    },
+    "baselines/common/input.py": {
+      "type": "text",
+      "size": 2071,
+      "path": "/home/user/baselines/baselines/common/input.py"
+    },
+    "baselines/common/running_mean_std.py": {
+      "type": "text",
+      "size": 6081,
+      "path": "/home/user/baselines/baselines/common/running_mean_std.py"
+    },
+    "baselines/common/runners.py": {
+      "type": "text",
+      "size": 670,
+      "path": "/home/user/baselines/baselines/common/runners.py"
+    },
+    "baselines/common/atari_wrappers.py": {
+      "type": "text",
+      "size": 9686,
+      "path": "/home/user/baselines/baselines/common/atari_wrappers.py"
+    },
+    "baselines/common/tf_util.py": {
+      "type": "text",
+      "size": 16969,
+      "path": "/home/user/baselines/baselines/common/tf_util.py"
+    },
+    "baselines/common/__init__.py": {
+      "type": "text",
+      "size": 191,
+      "path": "/home/user/baselines/baselines/common/__init__.py"
+    },
+    "baselines/common/cg.py": {
+      "type": "text",
+      "size": 897,
+      "path": "/home/user/baselines/baselines/common/cg.py"
+    },
+    "baselines/common/models.py": {
+      "type": "text",
+      "size": 8557,
+      "path": "/home/user/baselines/baselines/common/models.py"
+    },
+    "baselines/common/mpi_running_mean_std.py": {
+      "type": "text",
+      "size": 3706,
+      "path": "/home/user/baselines/baselines/common/mpi_running_mean_std.py"
+    },
+    "baselines/common/vec_env/vec_remove_dict_obs.py": {
+      "type": "text",
+      "size": 321,
+      "path": "/home/user/baselines/baselines/common/vec_env/vec_remove_dict_obs.py"
+    },
+    "baselines/common/vec_env/test_video_recorder.py": {
+      "type": "text",
+      "size": 1467,
+      "path": "/home/user/baselines/baselines/common/vec_env/test_video_recorder.py"
+    },
+    "baselines/common/vec_env/vec_normalize.py": {
+      "type": "text",
+      "size": 1854,
+      "path": "/home/user/baselines/baselines/common/vec_env/vec_normalize.py"
+    },
+    "baselines/common/vec_env/vec_video_recorder.py": {
+      "type": "text",
+      "size": 2746,
+      "path": "/home/user/baselines/baselines/common/vec_env/vec_video_recorder.py"
+    },
+    "baselines/common/vec_env/test_vec_env.py": {
+      "type": "text",
+      "size": 5162,
+      "path": "/home/user/baselines/baselines/common/vec_env/test_vec_env.py"
+    },
+    "baselines/common/vec_env/vec_env.py": {
+      "type": "text",
+      "size": 6195,
+      "path": "/home/user/baselines/baselines/common/vec_env/vec_env.py"
+    },
+    "baselines/common/vec_env/shmem_vec_env.py": {
+      "type": "text",
+      "size": 5178,
+      "path": "/home/user/baselines/baselines/common/vec_env/shmem_vec_env.py"
+    },
+    "baselines/common/vec_env/vec_monitor.py": {
+      "type": "text",
+      "size": 1971,
+      "path": "/home/user/baselines/baselines/common/vec_env/vec_monitor.py"
+    },
+    "baselines/common/vec_env/vec_frame_stack.py": {
+      "type": "text",
+      "size": 1150,
+      "path": "/home/user/baselines/baselines/common/vec_env/vec_frame_stack.py"
+    },
+    "baselines/common/vec_env/__init__.py": {
+      "type": "text",
+      "size": 668,
+      "path": "/home/user/baselines/baselines/common/vec_env/__init__.py"
+    },
+    "baselines/common/vec_env/dummy_vec_env.py": {
+      "type": "text",
+      "size": 2923,
+      "path": "/home/user/baselines/baselines/common/vec_env/dummy_vec_env.py"
+    },
+    "baselines/common/vec_env/util.py": {
+      "type": "text",
+      "size": 1513,
+      "path": "/home/user/baselines/baselines/common/vec_env/util.py"
+    },
+    "baselines/common/vec_env/subproc_vec_env.py": {
+      "type": "text",
+      "size": 5069,
+      "path": "/home/user/baselines/baselines/common/vec_env/subproc_vec_env.py"
+    },
+    "baselines/common/tests/test_doc_examples.py": {
+      "type": "text",
+      "size": 1351,
+      "path": "/home/user/baselines/baselines/common/tests/test_doc_examples.py"
+    },
+    "baselines/common/tests/test_plot_util.py": {
+      "type": "text",
+      "size": 717,
+      "path": "/home/user/baselines/baselines/common/tests/test_plot_util.py"
+    },
+    "baselines/common/tests/test_fixed_sequence.py": {
+      "type": "text",
+      "size": 1389,
+      "path": "/home/user/baselines/baselines/common/tests/test_fixed_sequence.py"
+    },
+    "baselines/common/tests/test_tf_util.py": {
+      "type": "text",
+      "size": 1072,
+      "path": "/home/user/baselines/baselines/common/tests/test_tf_util.py"
+    },
+    "baselines/common/tests/test_cartpole.py": {
+      "type": "text",
+      "size": 1098,
+      "path": "/home/user/baselines/baselines/common/tests/test_cartpole.py"
+    },
+    "baselines/common/tests/test_serialization.py": {
+      "type": "text",
+      "size": 4273,
+      "path": "/home/user/baselines/baselines/common/tests/test_serialization.py"
+    },
+    "baselines/common/tests/test_mnist.py": {
+      "type": "text",
+      "size": 1515,
+      "path": "/home/user/baselines/baselines/common/tests/test_mnist.py"
+    },
+    "baselines/common/tests/test_schedules.py": {
+      "type": "text",
+      "size": 823,
+      "path": "/home/user/baselines/baselines/common/tests/test_schedules.py"
+    },
+    "baselines/common/tests/test_with_mpi.py": {
+      "type": "text",
+      "size": 997,
+      "path": "/home/user/baselines/baselines/common/tests/test_with_mpi.py"
+    },
+    "baselines/common/tests/test_segment_tree.py": {
+      "type": "text",
+      "size": 2691,
+      "path": "/home/user/baselines/baselines/common/tests/test_segment_tree.py"
+    },
+    "baselines/common/tests/test_env_after_learn.py": {
+      "type": "text",
+      "size": 865,
+      "path": "/home/user/baselines/baselines/common/tests/test_env_after_learn.py"
+    },
+    "baselines/common/tests/test_fetchreach.py": {
+      "type": "text",
+      "size": 860,
+      "path": "/home/user/baselines/baselines/common/tests/test_fetchreach.py"
+    },
+    "baselines/common/tests/__init__.py": {
+      "type": "text",
+      "size": 89,
+      "path": "/home/user/baselines/baselines/common/tests/__init__.py"
+    },
+    "baselines/common/tests/test_identity.py": {
+      "type": "text",
+      "size": 2304,
+      "path": "/home/user/baselines/baselines/common/tests/test_identity.py"
+    },
+    "baselines/common/tests/util.py": {
+      "type": "text",
+      "size": 3181,
+      "path": "/home/user/baselines/baselines/common/tests/util.py"
+    },
+    "baselines/common/tests/envs/identity_env_test.py": {
+      "type": "text",
+      "size": 1034,
+      "path": "/home/user/baselines/baselines/common/tests/envs/identity_env_test.py"
+    },
+    "baselines/common/tests/envs/identity_env.py": {
+      "type": "text",
+      "size": 2444,
+      "path": "/home/user/baselines/baselines/common/tests/envs/identity_env.py"
+    },
+    "baselines/common/tests/envs/mnist_env.py": {
+      "type": "text",
+      "size": 2110,
+      "path": "/home/user/baselines/baselines/common/tests/envs/mnist_env.py"
+    },
+    "baselines/common/tests/envs/__init__.py": {
+      "type": "text",
+      "size": 0,
+      "path": "/home/user/baselines/baselines/common/tests/envs/__init__.py"
+    },
+    "baselines/common/tests/envs/fixed_sequence_env.py": {
+      "type": "text",
+      "size": 1054,
+      "path": "/home/user/baselines/baselines/common/tests/envs/fixed_sequence_env.py"
+    },
+    "baselines/her/rollout.py": {
+      "type": "text",
+      "size": 6782,
+      "path": "/home/user/baselines/baselines/her/rollout.py"
+    },
+    "baselines/her/README.md": {
+      "type": "text",
+      "size": 5129,
+      "path": "/home/user/baselines/baselines/her/README.md"
+    },
+    "baselines/her/her.py": {
+      "type": "text",
+      "size": 7498,
+      "path": "/home/user/baselines/baselines/her/her.py"
+    },
+    "baselines/her/normalizer.py": {
+      "type": "text",
+      "size": 5304,
+      "path": "/home/user/baselines/baselines/her/normalizer.py"
+    },
+    "baselines/her/actor_critic.py": {
+      "type": "text",
+      "size": 1996,
+      "path": "/home/user/baselines/baselines/her/actor_critic.py"
+    },
+    "baselines/her/her_sampler.py": {
+      "type": "text",
+      "size": 2822,
+      "path": "/home/user/baselines/baselines/her/her_sampler.py"
+    },
+    "baselines/her/ddpg.py": {
+      "type": "text",
+      "size": 21980,
+      "path": "/home/user/baselines/baselines/her/ddpg.py"
+    },
+    "baselines/her/__init__.py": {
+      "type": "text",
+      "size": 0,
+      "path": "/home/user/baselines/baselines/her/__init__.py"
+    },
+    "baselines/her/replay_buffer.py": {
+      "type": "text",
+      "size": 3669,
+      "path": "/home/user/baselines/baselines/her/replay_buffer.py"
+    },
+    "baselines/her/util.py": {
+      "type": "text",
+      "size": 4038,
+      "path": "/home/user/baselines/baselines/her/util.py"
+    },
+    "baselines/her/experiment/config.py": {
+      "type": "text",
+      "size": 7705,
+      "path": "/home/user/baselines/baselines/her/experiment/config.py"
+    },
+    "baselines/her/experiment/plot.py": {
+      "type": "text",
+      "size": 3611,
+      "path": "/home/user/baselines/baselines/her/experiment/plot.py"
+    },
+    "baselines/her/experiment/play.py": {
+      "type": "text",
+      "size": 1775,
+      "path": "/home/user/baselines/baselines/her/experiment/play.py"
+    },
+    "baselines/her/experiment/__init__.py": {
+      "type": "text",
+      "size": 0,
+      "path": "/home/user/baselines/baselines/her/experiment/__init__.py"
+    },
+    "baselines/her/experiment/data_generation/fetch_data_generation.py": {
+      "type": "text",
+      "size": 3603,
+      "path": "/home/user/baselines/baselines/her/experiment/data_generation/fetch_data_generation.py"
+    },
+    "baselines/bench/benchmarks.py": {
+      "type": "text",
+      "size": 6102,
+      "path": "/home/user/baselines/baselines/bench/benchmarks.py"
+    },
+    "baselines/bench/monitor.py": {
+      "type": "text",
+      "size": 5741,
+      "path": "/home/user/baselines/baselines/bench/monitor.py"
+    },
+    "baselines/bench/__init__.py": {
+      "type": "text",
+      "size": 99,
+      "path": "/home/user/baselines/baselines/bench/__init__.py"
+    },
+    "baselines/bench/test_monitor.py": {
+      "type": "text",
+      "size": 861,
+      "path": "/home/user/baselines/baselines/bench/test_monitor.py"
+    },
+    "baselines/acktr/README.md": {
+      "type": "text",
+      "size": 893,
+      "path": "/home/user/baselines/baselines/acktr/README.md"
+    },
+    "baselines/acktr/defaults.py": {
+      "type": "text",
+      "size": 87,
+      "path": "/home/user/baselines/baselines/acktr/defaults.py"
+    },
+    "baselines/acktr/kfac_utils.py": {
+      "type": "text",
+      "size": 3389,
+      "path": "/home/user/baselines/baselines/acktr/kfac_utils.py"
+    },
+    "baselines/acktr/acktr.py": {
+      "type": "text",
+      "size": 7037,
+      "path": "/home/user/baselines/baselines/acktr/acktr.py"
+    },
+    "baselines/acktr/utils.py": {
+      "type": "text",
+      "size": 1322,
+      "path": "/home/user/baselines/baselines/acktr/utils.py"
+    },
+    "baselines/acktr/__init__.py": {
+      "type": "text",
+      "size": 0,
+      "path": "/home/user/baselines/baselines/acktr/__init__.py"
+    },
+    "baselines/acktr/kfac.py": {
+      "type": "text",
+      "size": 45679,
+      "path": "/home/user/baselines/baselines/acktr/kfac.py"
+    },
+    "baselines/ppo1/run_robotics.py": {
+      "type": "text",
+      "size": 1293,
+      "path": "/home/user/baselines/baselines/ppo1/run_robotics.py"
+    },
+    "baselines/ppo1/README.md": {
+      "type": "text",
+      "size": 629,
+      "path": "/home/user/baselines/baselines/ppo1/README.md"
+    },
+    "baselines/ppo1/mlp_policy.py": {
+      "type": "text",
+      "size": 2842,
+      "path": "/home/user/baselines/baselines/ppo1/mlp_policy.py"
+    },
+    "baselines/ppo1/run_mujoco.py": {
+      "type": "text",
+      "size": 1025,
+      "path": "/home/user/baselines/baselines/ppo1/run_mujoco.py"
+    },
+    "baselines/ppo1/cnn_policy.py": {
+      "type": "text",
+      "size": 2417,
+      "path": "/home/user/baselines/baselines/ppo1/cnn_policy.py"
+    },
+    "baselines/ppo1/run_humanoid.py": {
+      "type": "text",
+      "size": 2434,
+      "path": "/home/user/baselines/baselines/ppo1/run_humanoid.py"
+    },
+    "baselines/ppo1/run_atari.py": {
+      "type": "text",
+      "size": 1583,
+      "path": "/home/user/baselines/baselines/ppo1/run_atari.py"
+    },
+    "baselines/ppo1/__init__.py": {
+      "type": "text",
+      "size": 0,
+      "path": "/home/user/baselines/baselines/ppo1/__init__.py"
+    },
+    "baselines/ppo1/pposgd_simple.py": {
+      "type": "text",
+      "size": 9432,
+      "path": "/home/user/baselines/baselines/ppo1/pposgd_simple.py"
+    },
+    "baselines/a2c/a2c.py": {
+      "type": "text",
+      "size": 9451,
+      "path": "/home/user/baselines/baselines/a2c/a2c.py"
+    },
+    "baselines/a2c/README.md": {
+      "type": "text",
+      "size": 833,
+      "path": "/home/user/baselines/baselines/a2c/README.md"
+    },
+    "baselines/a2c/utils.py": {
+      "type": "text",
+      "size": 9348,
+      "path": "/home/user/baselines/baselines/a2c/utils.py"
+    },
+    "baselines/a2c/__init__.py": {
+      "type": "text",
+      "size": 0,
+      "path": "/home/user/baselines/baselines/a2c/__init__.py"
+    },
+    "baselines/a2c/runner.py": {
+      "type": "text",
+      "size": 3241,
+      "path": "/home/user/baselines/baselines/a2c/runner.py"
+    },
+    "baselines/gail/trpo_mpi.py": {
+      "type": "text",
+      "size": 14662,
+      "path": "/home/user/baselines/baselines/gail/trpo_mpi.py"
+    },
+    "baselines/gail/behavior_clone.py": {
+      "type": "text",
+      "size": 5195,
+      "path": "/home/user/baselines/baselines/gail/behavior_clone.py"
+    },
+    "baselines/gail/gail-eval.py": {
+      "type": "text",
+      "size": 5886,
+      "path": "/home/user/baselines/baselines/gail/gail-eval.py"
+    },
+    "baselines/gail/adversary.py": {
+      "type": "text",
+      "size": 4674,
+      "path": "/home/user/baselines/baselines/gail/adversary.py"
+    },
+    "baselines/gail/README.md": {
+      "type": "text",
+      "size": 1094,
+      "path": "/home/user/baselines/baselines/gail/README.md"
+    },
+    "baselines/gail/mlp_policy.py": {
+      "type": "text",
+      "size": 2930,
+      "path": "/home/user/baselines/baselines/gail/mlp_policy.py"
+    },
+    "baselines/gail/run_mujoco.py": {
+      "type": "text",
+      "size": 9366,
+      "path": "/home/user/baselines/baselines/gail/run_mujoco.py"
+    },
+    "baselines/gail/statistics.py": {
+      "type": "text",
+      "size": 1802,
+      "path": "/home/user/baselines/baselines/gail/statistics.py"
+    },
+    "baselines/gail/__init__.py": {
+      "type": "text",
+      "size": 0,
+      "path": "/home/user/baselines/baselines/gail/__init__.py"
+    },
+    "baselines/gail/result/Humanoid-normalized-deterministic-scores.png": {
+      "type": "binary",
+      "size": 36226,
+      "path": "/home/user/baselines/baselines/gail/result/Humanoid-normalized-deterministic-scores.png"
+    },
+    "baselines/gail/result/Hopper-unnormalized-stochastic-scores.png": {
+      "type": "binary",
+      "size": 49110,
+      "path": "/home/user/baselines/baselines/gail/result/Hopper-unnormalized-stochastic-scores.png"
+    },
+    "baselines/gail/result/HalfCheetah-normalized-stochastic-scores.png": {
+      "type": "binary",
+      "size": 42194,
+      "path": "/home/user/baselines/baselines/gail/result/HalfCheetah-normalized-stochastic-scores.png"
+    },
+    "baselines/gail/result/HumanoidStandup-normalized-stochastic-scores.png": {
+      "type": "binary",
+      "size": 41015,
+      "path": "/home/user/baselines/baselines/gail/result/HumanoidStandup-normalized-stochastic-scores.png"
+    },
+    "baselines/gail/result/HumanoidStandup-normalized-deterministic-scores.png": {
+      "type": "binary",
+      "size": 32591,
+      "path": "/home/user/baselines/baselines/gail/result/HumanoidStandup-normalized-deterministic-scores.png"
+    },
+    "baselines/gail/result/Humanoid-normalized-stochastic-scores.png": {
+      "type": "binary",
+      "size": 40643,
+      "path": "/home/user/baselines/baselines/gail/result/Humanoid-normalized-stochastic-scores.png"
+    },
+    "baselines/gail/result/HalfCheetah-unnormalized-deterministic-scores.png": {
+      "type": "binary",
+      "size": 43702,
+      "path": "/home/user/baselines/baselines/gail/result/HalfCheetah-unnormalized-deterministic-scores.png"
+    },
+    "baselines/gail/result/hopper-training.png": {
+      "type": "binary",
+      "size": 547002,
+      "path": "/home/user/baselines/baselines/gail/result/hopper-training.png"
+    },
+    "baselines/gail/result/Walker2d-normalized-deterministic-scores.png": {
+      "type": "binary",
+      "size": 31858,
+      "path": "/home/user/baselines/baselines/gail/result/Walker2d-normalized-deterministic-scores.png"
+    },
+    "baselines/gail/result/Humanoid-unnormalized-stochastic-scores.png": {
+      "type": "binary",
+      "size": 46859,
+      "path": "/home/user/baselines/baselines/gail/result/Humanoid-unnormalized-stochastic-scores.png"
+    },
+    "baselines/gail/result/gail-result.md": {
+      "type": "text",
+      "size": 2575,
+      "path": "/home/user/baselines/baselines/gail/result/gail-result.md"
+    },
+    "baselines/gail/result/halfcheetah-training.png": {
+      "type": "binary",
+      "size": 515676,
+      "path": "/home/user/baselines/baselines/gail/result/halfcheetah-training.png"
+    },
+    "baselines/gail/result/Hopper-normalized-stochastic-scores.png": {
+      "type": "binary",
+      "size": 43173,
+      "path": "/home/user/baselines/baselines/gail/result/Hopper-normalized-stochastic-scores.png"
+    },
+    "baselines/gail/result/Walker2d-normalized-stochastic-scores.png": {
+      "type": "binary",
+      "size": 41895,
+      "path": "/home/user/baselines/baselines/gail/result/Walker2d-normalized-stochastic-scores.png"
+    },
+    "baselines/gail/result/Walker2d-unnormalized-stochastic-scores.png": {
+      "type": "binary",
+      "size": 47659,
+      "path": "/home/user/baselines/baselines/gail/result/Walker2d-unnormalized-stochastic-scores.png"
+    },
+    "baselines/gail/result/Hopper-unnormalized-deterministic-scores.png": {
+      "type": "binary",
+      "size": 34044,
+      "path": "/home/user/baselines/baselines/gail/result/Hopper-unnormalized-deterministic-scores.png"
+    },
+    "baselines/gail/result/Hopper-normalized-deterministic-scores.png": {
+      "type": "binary",
+      "size": 30425,
+      "path": "/home/user/baselines/baselines/gail/result/Hopper-normalized-deterministic-scores.png"
+    },
+    "baselines/gail/result/HumanoidStandup-unnormalized-stochastic-scores.png": {
+      "type": "binary",
+      "size": 50592,
+      "path": "/home/user/baselines/baselines/gail/result/HumanoidStandup-unnormalized-stochastic-scores.png"
+    },
+    "baselines/gail/result/Walker2d-unnormalized-deterministic-scores.png": {
+      "type": "binary",
+      "size": 38955,
+      "path": "/home/user/baselines/baselines/gail/result/Walker2d-unnormalized-deterministic-scores.png"
+    },
+    "baselines/gail/result/humanoidstandup-training.png": {
+      "type": "binary",
+      "size": 700385,
+      "path": "/home/user/baselines/baselines/gail/result/humanoidstandup-training.png"
+    },
+    "baselines/gail/result/HalfCheetah-unnormalized-stochastic-scores.png": {
+      "type": "binary",
+      "size": 53154,
+      "path": "/home/user/baselines/baselines/gail/result/HalfCheetah-unnormalized-stochastic-scores.png"
+    },
+    "baselines/gail/result/HalfCheetah-normalized-deterministic-scores.png": {
+      "type": "binary",
+      "size": 33521,
+      "path": "/home/user/baselines/baselines/gail/result/HalfCheetah-normalized-deterministic-scores.png"
+    },
+    "baselines/gail/result/walker2d-training.png": {
+      "type": "binary",
+      "size": 643940,
+      "path": "/home/user/baselines/baselines/gail/result/walker2d-training.png"
+    },
+    "baselines/gail/result/HumanoidStandup-unnormalized-deterministic-scores.png": {
+      "type": "binary",
+      "size": 46501,
+      "path": "/home/user/baselines/baselines/gail/result/HumanoidStandup-unnormalized-deterministic-scores.png"
+    },
+    "baselines/gail/result/humanoid-training.png": {
+      "type": "binary",
+      "size": 551074,
+      "path": "/home/user/baselines/baselines/gail/result/humanoid-training.png"
+    },
+    "baselines/gail/result/Humanoid-unnormalized-deterministic-scores.png": {
+      "type": "binary",
+      "size": 44438,
+      "path": "/home/user/baselines/baselines/gail/result/Humanoid-unnormalized-deterministic-scores.png"
+    },
+    "baselines/gail/dataset/mujoco_dset.py": {
+      "type": "text",
+      "size": 4448,
+      "path": "/home/user/baselines/baselines/gail/dataset/mujoco_dset.py"
+    },
+    "baselines/gail/dataset/__init__.py": {
+      "type": "text",
+      "size": 0,
+      "path": "/home/user/baselines/baselines/gail/dataset/__init__.py"
+    },
+    "baselines/trpo_mpi/trpo_mpi.py": {
+      "type": "text",
+      "size": 15098,
+      "path": "/home/user/baselines/baselines/trpo_mpi/trpo_mpi.py"
+    },
+    "baselines/trpo_mpi/README.md": {
+      "type": "text",
+      "size": 532,
+      "path": "/home/user/baselines/baselines/trpo_mpi/README.md"
+    },
+    "baselines/trpo_mpi/defaults.py": {
+      "type": "text",
+      "size": 638,
+      "path": "/home/user/baselines/baselines/trpo_mpi/defaults.py"
+    },
+    "baselines/trpo_mpi/__init__.py": {
+      "type": "text",
+      "size": 0,
+      "path": "/home/user/baselines/baselines/trpo_mpi/__init__.py"
+    }
+  },
+  "checksums": {
+    "verification_report.md": "ddcebc61730b4c363249d5014fff935890a2f5bc47abbad1285ac825a5157a4d",
+    "benchmarks_mujoco1M.htm_kw.md": "d4fe091c83128ea7dc7409ea81101d194a63052cf64b04abb20436e7a2643e05",
+    "setup.py_kw.md": "e7d6da4e3fa69a276c01640acc05a44ddc28837b49c645740de17577c1f7d63a",
+    "LICENSE_kw.md": "a6d7dbea4cf9e5575c3d7cfb62e3950b3599c83f413ef8927182a23939dc32f5",
+    ".gitignore_kw.md": "888fb733494e57af2196df47641a263b2899736ee07edd6927f54ebd280b1835",
+    "index.md": "1fdd7a04fe1539a8f6942a6e3c56110b1ac3c4b1ab93caf81e750d4232c71f30",
+    "doc.md": "1045d1538d835fa3b2159373ef3f420fdf2e242a8ff302734a4357802ec7ae0a",
+    "benchmarks_mujoco1M.htm_docs.md": "a5215cb60be49400fe0e2feff64f79e4f0eb7d9bc03c03d37851f87b1e6c618b",
+    "keywords.md": "03e7cd81f0e6d57af7111bb2339b4cd2518464820443c572a61c3932a8cfcce1",
+    "setup.cfg_kw.md": "5cc7685b4206c7ee4e31220532ed12c496b429e9382fe751c4178ab3950ee771",
+    "Dockerfile_kw.md": "6a4d0168124dee408defbc990fa6763c751508f32bb1b9396cc00f52b9be0f0c",
+    "sub.md": "6eb1c6315574e2955a857497d53c68746507e1fe72c01f775ae4ece96931a030",
+    "benchmarks_atari10M.htm_docs.md": "ab732e588c6e04fcf1d3d131a2dbad0df0f113f6d5ecae2b34e6cffb7a991af2",
+    "README.md_docs.md": "a0e31160c91cc80dab57eaedb27d19c9424608e692b9895b9b57da43b0899dcd",
+    "Dockerfile_docs.md": "36d9efb2ade294a87ec0491ec1efe7600d72c2d2a307826e01cf2969fdf5aa1d",
+    "LICENSE_docs.md": "bbdbf6e22c5712bd7426fe20ba7c60f91485f01b08dd88bc217c493f2fd4d9be",
+    ".travis.yml_kw.md": "64bd20fc005d077e51c9ac69e30b89289d73e077106bdf639f7d32f0110e4f84",
+    "comprehensive_book.md": "208129b583f4b696414a40d6cb9ace8a2ec6fbe39de6b5ac5a5fb57d63255e7c",
+    "benchmarks_atari10M.htm_kw.md": "7380abfb1008de9f63e586b6cb7b46013db7f2d94cbe828733717d15757621d6",
+    "setup.py_docs.md": "1234a0640edbbd47a01538333ba958457c022f063b5f2d3b2e0111916a6dc5d7",
+    ".benchmark_pattern_docs.md": "6e28f1264aef1fd2ec668124acaa9cd2f6c74032957c7c3a293d41467090a252",
+    ".gitignore_docs.md": "41b827ad3b691eea6050ef1c0d489012b6398441b27290e96ced3f8c2309df98",
+    "README.md_kw.md": "3d14bf3a467f49113c4dc44ebef5576e6011bd3b52fc1f7f77bccc4c974f6823",
+    ".benchmark_pattern_kw.md": "693bd26014b9d8241476dfccd17abfff1d466e567b349eb4f9b7ff9c34b375a7",
+    "setup.cfg_docs.md": "5f2c9061183524bbe6b6b5007a96672baa5773233d631ee8c46371cf8fe41e84",
+    ".travis.yml_docs.md": "83eaa9c7ea464827c1eb279456e3b3c6e327c01dbbc105698c6e15b6535bb969",
+    "baselines/run.py_docs.md": "dd1b4b47579d9d864e396ece72a515302fe636f9c9662d685307aec395bd70bd",
+    "baselines/results_plotter.py_kw.md": "a9e99c1d2bd3aebcfb527dbd7a7eaf3883d653b076f4252750d7a59494defd79",
+    "baselines/logger.py_kw.md": "0956ce52b8ccb2753c2ed516a560d4bc8af14f448e2b9d049d729d526365b3f5",
+    "baselines/index.md": "a9e0cafb1a897d0325dd1b893cdcec03f0e7940536d1aa4b29450915dc7cdba6",
+    "baselines/doc.md": "09d7b4bfd703ef16434c584543874f8a1c5af44668506a07e88560e9e24ad8e8",
+    "baselines/logger.py_docs.md": "a23c1edfacf18f5376467e988f3dbc006d25718f305b251d395c896337ef0e83",
+    "baselines/sub.md": "ea131addfd7099909728da9841412cd30c29b4b81e29a3012f3d196e1247b25c",
+    "baselines/__init__.py_docs.md": "0c5c418f5cd06567005b6b2c253de6edd50091c9b62ffd9dd6ed56c972e0493c",
+    "baselines/results_plotter.py_docs.md": "cfe165920319d20b1725c29f4273bd89ac0ecda68a85fafb7e0fc7e2f131a758",
+    "baselines/run.py_kw.md": "4f8f85737fe621c002aa5b975f151fd350ef8fdbcd3ec61d0c8bd804ae4bcc3f",
+    "baselines/__init__.py_kw.md": "b8269f811d435e97e65d177bb34584d6481563306155b8e27e7bec4a4e26ba86",
+    "baselines/ppo2/runner.py_kw.md": "67db8edde209120701ba8bf0d9e670a128369b283de7fda151eddf496fb74f50",
+    "baselines/ppo2/index.md": "be4f5b1e9e69c3ae3b7d983aec4f00904fa47b62fbe24db948739e3c3de72870",
+    "baselines/ppo2/test_microbatches.py_docs.md": "edacca6571fd34f20943cbf1e4d23e6b38fb8a7c274ad19b8c7f7fb4c1d45133",
+    "baselines/ppo2/microbatched_model.py_kw.md": "fb57dd763aaf41a6bc9cf52702c274c7199ce5c98672d4b2215246dbca23bcd8",
+    "baselines/ppo2/ppo2.py_docs.md": "a70ad00267f1008de3e95e3df4517cd53dcb4fa2879fb6fee179ba2d39d1a0d7",
+    "baselines/ppo2/doc.md": "15ad7dc0a231e9e885af789ea465c026883bffc34905f0d22a550ed81ecbcae3",
+    "baselines/ppo2/model.py_kw.md": "e6b1ad27e6f5a0326a71b619af4ffa4589442fe517734a3b299866c75ad2baf4",
+    "baselines/ppo2/runner.py_docs.md": "c5eb0474db42b3b15ac802fad8cda31be93191e4fc26498c5312be7c409d1766",
+    "baselines/ppo2/model.py_docs.md": "aafcea4d99e3c1ad3cdce9c5aca5d6cc464bd354d1cdb6113cd72c44b2e598d1",
+    "baselines/ppo2/sub.md": "5c0380cc17d673c055ba1d0c3d74f8fa77232d921f261e19d5405ebfa41108c4",
+    "baselines/ppo2/test_microbatches.py_kw.md": "b75e70af5d64a4398029508134a38abdce5e7779baa9649f8e5c5d946ecd5b90",
+    "baselines/ppo2/ppo2.py_kw.md": "fd9ba73e49153d4280bd6185e5f14105444cb3f0560464421357448673aabad4",
+    "baselines/ppo2/README.md_docs.md": "1dcbafedbdf33059ed9cdfb313e9a23f3b0cac7f352e2baa957ade35105f7090",
+    "baselines/ppo2/defaults.py_docs.md": "e53fd731dd8cd6533742441535b71a9f4ce5560a03a9458b6aac123c79ba55f4",
+    "baselines/ppo2/__init__.py_docs.md": "f4c8820b10087b1480a7a79a5e7b5be5ad1c7e7d7643b0ad3fa8f018327cbaf2",
+    "baselines/ppo2/microbatched_model.py_docs.md": "38960dffb57f9eed0bb7bf28673bc784546ee6a38203683fb3b1fa73c5afee08",
+    "baselines/ppo2/defaults.py_kw.md": "05a3d155a4dbdf5df38c7477065b712d4130da6dd205a34a5b74e34970670335",
+    "baselines/ppo2/__init__.py_kw.md": "659dd01689454b77ade2764cb08fa527b50a1f090a2362ac1d8bd435c02a9a8f",
+    "baselines/ppo2/README.md_kw.md": "4bc27ab485f68d1c44c058f5f46eb8f7bc41d0a0a2807c300592cb6360e5f540",
+    "baselines/ddpg/test_smoke.py_kw.md": "26440808e488cf8b54c0c7a3c7347e63d865d3f79e970dc7376e5eb82ba071c7",
+    "baselines/ddpg/index.md": "c7c45fc627ebe7f5344ab334a840384973ad7f135cd8be3527449f3a22e8087d",
+    "baselines/ddpg/doc.md": "a2d12dfe8d29106f163556c0d20660b08f16e6182b444fb93430f5864f968b7b",
+    "baselines/ddpg/ddpg.py_kw.md": "01a07a233090890382016db6c26bcab16166aae3dce4e475cf98cf8521e002c2",
+    "baselines/ddpg/test_smoke.py_docs.md": "6cf752fac68f3a9bd267c3d98da12c76cc7788d0f29d3373da4ffea7b53dcf0e",
+    "baselines/ddpg/memory.py_docs.md": "621a05c78d774cdf48dd300b4afa90ae59ac842ed98df89ed631ed9d4b033da0",
+    "baselines/ddpg/ddpg_learner.py_kw.md": "9fca6edcfdf7197af5dec748abd99b67239b67f867205dc6d5537ad0e9fceec7",
+    "baselines/ddpg/noise.py_kw.md": "82f5f8df5d0a471b51f79d984881a1f3b2f3efa517441a604a92c3cdf8c9c6a2",
+    "baselines/ddpg/ddpg.py_docs.md": "89ae88572d6c75a5792b07bcba1d3adcf059998208a4bd365c4554376518d70b",
+    "baselines/ddpg/sub.md": "cf51cc9221f173becc926dc85b0ed307b00afc017fa7f3df3d6f48a009a168a1",
+    "baselines/ddpg/ddpg_learner.py_docs.md": "dcf86bf124ab931091b3412e612eb61b253774efcbfc9a3576071c58bd20229c",
+    "baselines/ddpg/models.py_docs.md": "d76a7acf32038a91807c130c836dd5e366684ead78442f81d5e1f46f2ed1d0ec",
+    "baselines/ddpg/README.md_docs.md": "e27094658fbed1b99d58724025106919a94d3e0ab4725f5a61bf6c2bc53be39e",
+    "baselines/ddpg/__init__.py_docs.md": "46b35bb8664ac345782bdabcbd198e398d80fd042ad4c3008436a5f5fa27718c",
+    "baselines/ddpg/memory.py_kw.md": "766be7b855cbe1a53ba5f57fa4b4d2b82bd60ee9e234276fefea08afdb218dea",
+    "baselines/ddpg/models.py_kw.md": "f9d7e036320fd9ac6a6c8e27174982e9eb7267df24ea0d5fb794fac33248ee10",
+    "baselines/ddpg/__init__.py_kw.md": "0f1a431d714abeee78eaf454580f1e2dd5f057e3b72e97dcfb14f36da2f835ac",
+    "baselines/ddpg/README.md_kw.md": "a1b95fa5c694431305dbe05b8e1331d8cd175fdabcb47e8b56bb4784d4fbeeea",
+    "baselines/ddpg/noise.py_docs.md": "825bf8f94e655c41b9d28cbe1bed1d22bb137f64731c4492d31508fd9d11c2cb",
+    "baselines/deepq/utils.py_docs.md": "bf0ce39c16c6f8dc8c1fc4a0d6b510637bf4c85d3b93b3213ba69d77b45fa47f",
+    "baselines/deepq/utils.py_kw.md": "2e577c663eae8e67e032cee05e35a3932ba291976d772811a59faf23170cf99b",
+    "baselines/deepq/replay_buffer.py_kw.md": "20874a72f683085ad9ff28f2f5a2c90c5de68d441e468108093e7c5a57274fdc",
+    "baselines/deepq/index.md": "5a9d73c4c637a00fe75bb1b51aa66239612ceed98766fd37b4a2f02bdf484827",
+    "baselines/deepq/doc.md": "8b3f93fe3fc11b301c5cfde18e30527f6a37c235db1a82e2ca81a900fc09fbfb",
+    "baselines/deepq/deepq.py_kw.md": "e9a8c0bdd4ef4b6b0e65c3726c89a89151da62abd7ba0e839d6edd54cd0a746b",
+    "baselines/deepq/sub.md": "ecacd347d9558fc3114b0c3cbe36999216febaf068341cd04e299099c4a070f1",
+    "baselines/deepq/models.py_docs.md": "45d2c217fbfded37c779c3e076f72a1917af835f081336fb3a0a3b87e1dcf41e",
+    "baselines/deepq/README.md_docs.md": "8d7dc844778e00ad2c408ca2e80028f9256f84d7c4b66236c95e376c3d4f7aea",
+    "baselines/deepq/defaults.py_docs.md": "c0a322653751aa4a372a369141432312df4d78490bce1b5a3e31a9c9b4e5c2dd",
+    "baselines/deepq/__init__.py_docs.md": "90fbc51308568a9bba203c3d2cab85a6b6d221506ba30215a0f2d9d3ec6397f6",
+    "baselines/deepq/deepq.py_docs.md": "0aa23bf53371e78bcd4bb982ef9d196fa735594f73ab23ec5b4345c6a14e3fdb",
+    "baselines/deepq/models.py_kw.md": "7c4777697412fd7c559f0fa3e6f0d07e6a987383bda7bed863ffc05fd8940711",
+    "baselines/deepq/defaults.py_kw.md": "9a5fe3e9c2889dbbf42067215cee30f18edf7876949870f8d4ca61e831fa8e02",
+    "baselines/deepq/build_graph.py_docs.md": "d1cbe6d792885220e53d5540cf84744a71f215666827967349f48b0f24a83f3c",
+    "baselines/deepq/replay_buffer.py_docs.md": "220c6d686b52c2effd2a5c431baa9e1a81ba74bdc80454a719812a886f047a45",
+    "baselines/deepq/__init__.py_kw.md": "5a8e882a105786fda9934850316e60aa07bea1b66535c819ec9ca982e64ff004",
+    "baselines/deepq/README.md_kw.md": "4ac0f1f581e0e2e79a80622c7df5704e0e87e75cb65b22f2ba9debf44b8aa986",
+    "baselines/deepq/build_graph.py_kw.md": "3aead5031d32a3964bd44f145818a16bb90f952fef9ddf90b326810bf2caa355",
+    "baselines/deepq/experiments/custom_cartpole.py_kw.md": "dd30644c4596412ed11a862fa207ea8876930263ede13a55e536e4694475759c",
+    "baselines/deepq/experiments/train_mountaincar.py_docs.md": "2d52e0cc2fb7dbd3c8a26866ad1af8971f87b15904dd1374159016191a16c644",
+    "baselines/deepq/experiments/enjoy_mountaincar.py_docs.md": "1faaf8b7c26f7bc7af8b5579e8eaa4edc6c023fe0f359f8548b40a67996b1113",
+    "baselines/deepq/experiments/train_cartpole.py_kw.md": "b8f7fc99f0588bbdaa42e35255e30bb2b864c314fdf0dc6c4910d791c5a8b058",
+    "baselines/deepq/experiments/index.md": "fa07a32fa984a049c91e8477e543a378d8b9fda04f165c471d39ff0e347b6e9b",
+    "baselines/deepq/experiments/doc.md": "164b64a345607d62e4a9c21aace8a795cd6a4ef8d7896eba15e35992b279d94e",
+    "baselines/deepq/experiments/train_mountaincar.py_kw.md": "d5198fd927fefb4917b0e75d620ed562aaf4efde633db3aeb0d603d58a0f7e12",
+    "baselines/deepq/experiments/train_cartpole.py_docs.md": "2ed15cd1c5e621435bbacffaa8b90416d5e68610122a9a6afbc8c0663ea728b6",
+    "baselines/deepq/experiments/enjoy_mountaincar.py_kw.md": "b6394483ff8e52c251784c69fdb0d6685feef6a30528cc230af2dfefd9c4c523",
+    "baselines/deepq/experiments/sub.md": "9cc3a012a0010059e42c83f6adecee03d3a6d5cf58087998bab705f6320d6fc8",
+    "baselines/deepq/experiments/custom_cartpole.py_docs.md": "3afd0e73e0410e2586557eac2382f490f3c519989355c746fd51e44e575825a6",
+    "baselines/deepq/experiments/train_pong.py_docs.md": "c5ab70b7639ee83fab2a4b2310439b1a79560ceef03b099045cd64fba0adf829",
+    "baselines/deepq/experiments/enjoy_cartpole.py_kw.md": "463f506c65cf1717b7393a317f18f758c23432f4ed17451653975a02115f7c5b",
+    "baselines/deepq/experiments/enjoy_cartpole.py_docs.md": "4fb40c9284ab2d534acf124925f0452aafbd29caaf8f15dba309b67f4e5506cd",
+    "baselines/deepq/experiments/train_pong.py_kw.md": "9e38aaed3bd569567387c8582db48a1a56c8224ed1f67b8ef309c47b793ec4cb",
+    "baselines/deepq/experiments/__init__.py_docs.md": "20d4e265e3f809f23d225d04c1c645714892c9bf524866015f5b956b0ee1162e",
+    "baselines/deepq/experiments/enjoy_pong.py_kw.md": "4fdc0877f1cead7cfa9f0312526529e415bfd9ed3194e1ed4c3c10824d4a608a",
+    "baselines/deepq/experiments/enjoy_pong.py_docs.md": "1cabf225f2e8db908e5afaf460fdc6f219e39a509e5ac89e6d5f3a600be2dd5d",
+    "baselines/deepq/experiments/__init__.py_kw.md": "e6122dacb1837889aabcef4e65bab65a8a101e859f7320474933340cfc3a6fa8",
+    "baselines/acer/runner.py_kw.md": "79696933c7ebc542fed546e8617c514014986898c16d6473d0290a9709029fe1",
+    "baselines/acer/index.md": "a8bbc9f9745e7d386884c0b5ff0f1aa80db0ddc80db94aef30eff05f3e3c2b41",
+    "baselines/acer/doc.md": "44cccf4ece28c4148e198d89a52303f959299ac68c76e990bb9417b187c944c0",
+    "baselines/acer/acer.py_docs.md": "85d33da73f2267004f647ab2a73ec86574928ea1c106c62446332543b8cd1d13",
+    "baselines/acer/buffer.py_kw.md": "d02586bc88119101ce5b42a22154aed1fca813d1b999d93750b64d49cef635e8",
+    "baselines/acer/runner.py_docs.md": "f9b159ac170260563d3c99898ca5ab0eea520551286c6c85c41698d0da9b291d",
+    "baselines/acer/acer.py_kw.md": "0a807ee2ff173001863b1c5490a5aa4d657148f149986f2889179b16502fd01f",
+    "baselines/acer/sub.md": "efe7d8a59dce81a95dc3f65202246220437a236c1f2cc2fc957e9aadb5adf8ed",
+    "baselines/acer/policies.py_kw.md": "95aa04985d1c9173196bdfe48ffebdedd7cb915d29879b56580ef69f9396a1dd",
+    "baselines/acer/README.md_docs.md": "cc478da64fa3a86f5636ee6569ffa6e98a387d861b6ea0bdb7f2e5b10e81549b",
+    "baselines/acer/defaults.py_docs.md": "84f969ec7bf497fda58ad405d5ef39b0d080badb61e45bdad07bed43495404de",
+    "baselines/acer/__init__.py_docs.md": "6328dadaf549a70debd101a381dfc7c7743b14dd3781b97036536e1521b0065d",
+    "baselines/acer/policies.py_docs.md": "1afbea15c1514fb9ed63ed586bafae7dba2604f95550bd8e59f91a3b0bcd7f07",
+    "baselines/acer/buffer.py_docs.md": "7f43562befe70f7b7709b73bda904b8324958dd64368fdc207b71baef6d2c215",
+    "baselines/acer/defaults.py_kw.md": "e5e7f441975ba2186ef867bc231ce282d470e851ec3e999deccf2bb7cb11d387",
+    "baselines/acer/__init__.py_kw.md": "59ed04605426112c3fba4e71fe271e3be746e1caa614a9821171ed07f75e9bd1",
+    "baselines/acer/README.md_kw.md": "2b27e04ab70fb1fa3f531995020aff4bc62e888ec3c32a160c52b0bbdcf68b37",
+    "baselines/common/runners.py_kw.md": "9f9c65e1ad84459a2223c5e8b05a8d66a0aa781baf930f4fd10b6c88618d63b7",
+    "baselines/common/mpi_moments.py_docs.md": "87c58c970ab2d4d841477839ec2cf52ccce55e249055cede97c73a4fd34f4dac",
+    "baselines/common/tile_images.py_docs.md": "614caa8cc769cfc238d743662dfe27dfdc57b5fd570ff405e90a61696418387a",
+    "baselines/common/atari_wrappers.py_docs.md": "395cbc6a18fc24545bafaa9df7de6fbe7568c0bf8c49601e4492d83c7d959b4e",
+    "baselines/common/cg.py_kw.md": "7c390257ef6b5b2a473c27cf740c06a783a959f217e641d1a0fd942b9d4e26d8",
+    "baselines/common/wrappers.py_kw.md": "288cb8a44f0d45afe72382ef414ff3a6a238591f4e4f2ab4fb090626fd07d478",
+    "baselines/common/segment_tree.py_docs.md": "229638311372741024fd60a1c7902eb7e86c11d133b4d5e5b93f31adfc0ddf80",
+    "baselines/common/mpi_adam_optimizer.py_docs.md": "e3483aa024d686f8fd5b5ab10d0844ceed686e338a517cf61244b84f0089d764",
+    "baselines/common/mpi_moments.py_kw.md": "989fde4c5e7c40e48ebec2b3d8b6f8af3e9bebebc3ab1d71a50b169de3f7aa18",
+    "baselines/common/mpi_adam_optimizer.py_kw.md": "075af4a61b032f1a543eb0351619719ef718ebc37f584613eba1b2bc3d6c76f8",
+    "baselines/common/index.md": "af9644d16d6a40c6b55eeb143d453b6bbde99a446ee90eea603880e48f9b1aec",
+    "baselines/common/distributions.py_docs.md": "2013a8482ae7177afc3188eb7abd6f784af2adb1187613649403e5734257eaab",
+    "baselines/common/math_util.py_kw.md": "07f045be37f20a6ed14e5ae10c7975f7480d36868d9583c375b3324df69860d8",
+    "baselines/common/mpi_fork.py_docs.md": "dfea7c55e158a11317486827f9bd59893d8721ab0af8384c4c3fdee1a08a9aca",
+    "baselines/common/doc.md": "643b75787d7b187e24dc33a1c85aad80cfea4cb4e53eef811e9ca5102b28f067",
+    "baselines/common/mpi_fork.py_kw.md": "74b5b72718cae804ecf9b8847428b5c52cf18829081bd09e3060957b604f4982",
+    "baselines/common/retro_wrappers.py_docs.md": "e74c82a5b928aed8aa116251bf3fdff5d68df82faffbea16f28affd9eee1885c",
+    "baselines/common/console_util.py_docs.md": "081c844ecdf0f445a16aec910762d06acdd755d34de1ec207ad21e4b90811006",
+    "baselines/common/schedules.py_docs.md": "594fbe816fa387e749a12141d204951c10afe69952cd7146332d7ba8c76dfc10",
+    "baselines/common/mpi_util.py_kw.md": "271d634544508538c0ad1c99614361f16cf04e74720b8f2a8c34d4fda9c78ca0",
+    "baselines/common/test_mpi_util.py_docs.md": "c4ca4f68a3d73b35545ca73471667ff2c78ed1d7a0ea0ecb8713a006d1597ef6",
+    "baselines/common/dataset.py_docs.md": "a385a7f5f16835ebf81658628be4b895042964928381574e06025b5a0baa7aad",
+    "baselines/common/distributions.py_kw.md": "02e50961fe5b5022c3adf7bd0ef66130f4f495de34c48c14fa6652c03354fb74",
+    "baselines/common/wrappers.py_docs.md": "40ec9b65368963fbc2a739e9d8f4d333354cdef346369dcf277b706c25410992",
+    "baselines/common/input.py_kw.md": "e691dc9c38d9634bdfd6206afd5f7e4378a41fd296b60cf0b7576f71466797f4",
+    "baselines/common/cg.py_docs.md": "85d7ce18a87753d85b7188b6b250456cdfd14606e60bf6a4ca855334b2449a0e",
+    "baselines/common/sub.md": "08b6d961eb0202340120b0787bd86538d322a699d04d8e1dd8e9ec2e44988e89",
+    "baselines/common/segment_tree.py_kw.md": "8e00bda9f49bddd34389b44d5c3eff040e86a24cbdd544dcee9ca12c2554be5c",
+    "baselines/common/cmd_util.py_kw.md": "ea4e805497d31572eada95a0279dca97e50ff5b0f81399d07ba831ca37b0bd37",
+    "baselines/common/math_util.py_docs.md": "66fcd4cbfe68299021910518e4a8fcca3b6898a78f12fa4b6833cc1ae16748a8",
+    "baselines/common/models.py_docs.md": "ee4d89c4c070e697a8b41f18f9eb10ca078546d6b21bb4cfa51fe2b690563ea7",
+    "baselines/common/dataset.py_kw.md": "7c5420ac32ca11f862bf9f6c433635964c2ee9a3c37d16c9a60e12fd8bc08f2f",
+    "baselines/common/schedules.py_kw.md": "dacbd0111d55f8aa000ade16ebb8eb92d243b48b1d2475ea787779a32fa8ef87",
+    "baselines/common/policies.py_kw.md": "a0b2f6c7cf504190f38129ca89f34b3e3b4510800da94e4fdb3bcbf30a75a233",
+    "baselines/common/retro_wrappers.py_kw.md": "bd7a77ce9eaf3c52997bc43f445aca43cf75a974b552711cc3a278c9f76994b3",
+    "baselines/common/mpi_util.py_docs.md": "ae9e19107295e76db41431b2b504718a165aea223eab9f1a2fd54c147cf8c2c6",
+    "baselines/common/__init__.py_docs.md": "6a6634cfb1edd8ebe3543c571b124d732e7323631feb360157d86a5afe9ec6c4",
+    "baselines/common/plot_util.py_kw.md": "8d6e036423c3dd9d190b3d2a590f3ff4af14b175e08ec4214331dc3d89c133a4",
+    "baselines/common/policies.py_docs.md": "452a0f38f6ee93faa73283d669cc6fd16c6fd82d07cbb4caa233eec082b1f59c",
+    "baselines/common/atari_wrappers.py_kw.md": "fd0aeb87b14cef316425da361370a3e35ae3c71dc3b6a64217eae43cf94d4fcf",
+    "baselines/common/tile_images.py_kw.md": "f68d5e5a31e38f12fc5764c89ed2cad997b8871277aea2ca94b33dff3401b27b",
+    "baselines/common/cmd_util.py_docs.md": "6e477b882cbd893dbce517ed0b94ba8424aeae3ca3cba4376a6c087ea89137b7",
+    "baselines/common/mpi_adam.py_kw.md": "495b11d101a99947b1f6664c353daa7e14a9e5f3b142d73945d72ee8f4067cd5",
+    "baselines/common/misc_util.py_kw.md": "2464abf83a7b82bafe727ec74a92ff413dd0e5d54b27d0530731c3c782e9f46a",
+    "baselines/common/tf_util.py_kw.md": "13412539491f4ed1c157e2644141588f0021f7f46a83b36cdc6c0b9face7c316",
+    "baselines/common/mpi_adam.py_docs.md": "03730c918c2c829b5a73209a7fa846f38fb6959521452bb5c56161dc2812003f",
+    "baselines/common/console_util.py_kw.md": "82e1a8790ea8ad6310f27ffefac52b89cf0a793381cf79b16439cbaa4a8a655a",
+    "baselines/common/test_mpi_util.py_kw.md": "9b0842e58232ad1f5d244881cccc0c646037151e2327588eb6676f63f2eedd04",
+    "baselines/common/models.py_kw.md": "e6c076970256cca3f86dd163f027105da3712f6204e1732941699b6fa4313fcc",
+    "baselines/common/running_mean_std.py_docs.md": "82d68a9e2f360b132df67cc90d021ae4bdb57efdd492bb8092b63d79779f13fb",
+    "baselines/common/mpi_running_mean_std.py_docs.md": "36612f22ed277dbce293e56b881a2a096ed9cd502d29c2322c94f475aee80525",
+    "baselines/common/mpi_running_mean_std.py_kw.md": "0ac06fed94c10001582c4426aa3fd7385843dc1b4621efe296a47fc27ff31951",
+    "baselines/common/input.py_docs.md": "052f4c3b51650d4f2b213f41adabeb4cbff5a7fa9bc4f4f1f805bad875ec4ec7",
+    "baselines/common/tf_util.py_docs.md": "9704456585bedd3491638a335e89b2d8fabd68dc16785a91aec268fb53ebb2d4",
+    "baselines/common/running_mean_std.py_kw.md": "124616d472e9316fffef439c7245eaf9b886030626945da72610e517dd4092bf",
+    "baselines/common/__init__.py_kw.md": "88e0cb5dca4b3bbe2cac861790f4f9c0d5b6b85932b1c815587f0a0e4e07161e",
+    "baselines/common/misc_util.py_docs.md": "11be6bb98275a67bbbcd02ea162158ffd68ac5b6bd3c8920a8189bdeb81ab6b8",
+    "baselines/common/runners.py_docs.md": "e31851dc6271ebe6ca03a13c1b400161b225921f5eea0ce1a1ea3e02d000c5c6",
+    "baselines/common/plot_util.py_docs.md": "107631add9d5f58196833ae3e1b79840df075378a8b17506d7a563eb665a35e5",
+    "baselines/common/vec_env/subproc_vec_env.py_docs.md": "fcd4c347867caca47ad1eed558af32c6c7ea5f481ceea420ca16023cb5f01bc0",
+    "baselines/common/vec_env/vec_monitor.py_docs.md": "8d60dac0a25b335916e26210c1752559986509ca4ff6ad4e9c29019077bf6a6c",
+    "baselines/common/vec_env/vec_video_recorder.py_kw.md": "5cee8988f49da88efd7450f403c8ea4dee7ccafa79557bbb5f21d96f067aa4c2",
+    "baselines/common/vec_env/vec_env.py_docs.md": "28a21cc37608d946241d0fbadb989c8dd1061f1a45524690d2b644701dedab3f",
+    "baselines/common/vec_env/util.py_docs.md": "230f2da3b37b226e8f735ffcc18be5425e662009fef35f7d9d5786a996387ca6",
+    "baselines/common/vec_env/test_vec_env.py_kw.md": "0f2eff71ed4c12668a75f4504733b35eca34918ddbcde7eeda2ae80480300995",
+    "baselines/common/vec_env/vec_env.py_kw.md": "327f0d2bbccaf9c0d934369200dab5873de3f54c3b63788c212a24b140d33a98",
+    "baselines/common/vec_env/shmem_vec_env.py_kw.md": "aa7f19f34bae5e841c13ce712e21da058a2517306bda993f209f80445d8f4ba8",
+    "baselines/common/vec_env/index.md": "75fb50ca1b546d0af2f8686e62bdddcedad197156b4a4d4fcb1ddb589c7c017f",
+    "baselines/common/vec_env/vec_frame_stack.py_kw.md": "cd16a8b7b99e0274f20436511d4098108f1fb92da0a5cbdb9b1404747b78003f",
+    "baselines/common/vec_env/dummy_vec_env.py_kw.md": "4f81f1c8a49ef0640d4aedd0dc52e3f9f53e4059ea07ae29f05c8ebbe811c38e",
+    "baselines/common/vec_env/doc.md": "7824370d2e568c692cc79e922653a835dcd6ca2cf693c95b3a3699fabca61760",
+    "baselines/common/vec_env/vec_monitor.py_kw.md": "b0876eb1eef2b9b80f43aabdb3845dbf99f7a13854f0363e15d1bf26a5a75b13",
+    "baselines/common/vec_env/vec_normalize.py_kw.md": "12bd218478448bef3838d602c08045be90a341732682c9add7e5fbb6c99081bc",
+    "baselines/common/vec_env/vec_video_recorder.py_docs.md": "06b7910529a9f5dab2338815bcbedd73ad612e05157d7be6856aa48c82b02153",
+    "baselines/common/vec_env/test_video_recorder.py_kw.md": "f246c7460730e3b198aa8f86e9fe5dde8d9c6f3cdd34a39cd32928215318f1a1",
+    "baselines/common/vec_env/subproc_vec_env.py_kw.md": "986ed24105622bc3cbe6040d6c73be38670b6e2e67ffa6cf13377fcc3b81fb54",
+    "baselines/common/vec_env/shmem_vec_env.py_docs.md": "103a545345f9c8039b2cbb5369cbfc36fc4b1e529690db087d3f5a250f228093",
+    "baselines/common/vec_env/vec_remove_dict_obs.py_docs.md": "3c59739b8264a0f26e0b6dc889d111b1abb8695a536c111b53ff780d79cf6fd7",
+    "baselines/common/vec_env/vec_normalize.py_docs.md": "e53bc2b2dc99ab17f89727cf922d2027a0615389080baed622ffcc6c1f1f7b88",
+    "baselines/common/vec_env/sub.md": "1ac2bf4c80714fe4fcdd3ac8f8889cfad02b8c9a7be61e064493057517aed8cb",
+    "baselines/common/vec_env/dummy_vec_env.py_docs.md": "6d324b556671081d4792b108cadd1d70f1d9a0dc344d9a73272d8d314b15a52c",
+    "baselines/common/vec_env/__init__.py_docs.md": "0e695662c14d7a2c5e0f36f5e4c41fd972ab91451bb3c932a044b9699d7d4daf",
+    "baselines/common/vec_env/util.py_kw.md": "3d1626c1d3200742b053ecf6e0c69e9117eb38ae411abefe01530b26dd0a7274",
+    "baselines/common/vec_env/vec_frame_stack.py_docs.md": "e0ba5bb9946a075de47ef2b7b82ae344030b2221f2d301a4af7105ee883f2f64",
+    "baselines/common/vec_env/test_vec_env.py_docs.md": "d4043b81d7cbdb41437a10e1b3240f03fc79ca0132a09f21631609c2b201e476",
+    "baselines/common/vec_env/vec_remove_dict_obs.py_kw.md": "1689e086645e4bbcfdd60d566c3a72ad927a67ebc3e22450e22edc90e37eb277",
+    "baselines/common/vec_env/__init__.py_kw.md": "a0747b4e1abf8588f9d016828a12e7ce760f867ac09d963fcf938dee7c7de709",
+    "baselines/common/vec_env/test_video_recorder.py_docs.md": "c34c8b08df2f92a7c43aac57d03f15370fd8b7f8aa41e83a8f93bfc954bb38b3",
+    "baselines/common/tests/test_tf_util.py_docs.md": "8e84dbfa09bc0f377fdf730d658cc56604f27187c00e7c2bec04d414ba0080d2",
+    "baselines/common/tests/test_serialization.py_kw.md": "00e22f80d5a6ca9d83c11e615dded3fb6095a00278f601716fb66606d6854e50",
+    "baselines/common/tests/test_segment_tree.py_kw.md": "d6f3e38619a8592a307c41f64f3ea8ea45f549d5f425ea6d04eb0eafbe2a620d",
+    "baselines/common/tests/util.py_docs.md": "6e285807d5ac895a427cd9a942dc25a521eff4580c62d75af84586d366921174",
+    "baselines/common/tests/test_serialization.py_docs.md": "e9b84723732e55d6a0ede80760d5f0144d6a2f37dadf6be402ab38e83de2f61b",
+    "baselines/common/tests/index.md": "79907d0bdcaa70de59133e2c8f07fa2464d0a40b656b5f263150f60ad6160fde",
+    "baselines/common/tests/test_fetchreach.py_kw.md": "8a0bd1b06b5f20f4e80f5f817c6f4b986378f1773675d3a3bcd61c957e6fd7ed",
+    "baselines/common/tests/doc.md": "d03fdd203d4f4f40e156257edc1589f314578f6e04e45927a2cbbf271f33bc19",
+    "baselines/common/tests/test_doc_examples.py_docs.md": "8bd1fe15865b3de110493163201ae6323731fc9ee1d458077e753c509a2a30c1",
+    "baselines/common/tests/test_env_after_learn.py_docs.md": "4b8b2a6bf5055e57e4dac7c3d679266df3dcefb3ed3f40efa48b300e537613a4",
+    "baselines/common/tests/test_with_mpi.py_docs.md": "c9eee25eca74999d5b7703f09395dd7ca13faf936dae33b3226baa68cf9051b1",
+    "baselines/common/tests/test_fetchreach.py_docs.md": "e907f5cc06a25a457f09b25fdd728675cc859d4fcfa7062a0ce41b40cf41d51e",
+    "baselines/common/tests/test_identity.py_kw.md": "70a08fa9a3d0758dbb9669fc487596244ada125af2cd2e59bb33818f0a3e42bb",
+    "baselines/common/tests/test_mnist.py_kw.md": "60f6a5ad80579adafdfde93256d340669ece0d0854c3c8fe3770e79c33e6af92",
+    "baselines/common/tests/test_fixed_sequence.py_docs.md": "39523b78967a64ffce2f75266e4a8c8a33a028e813183a929f0d35c1a61a3f77",
+    "baselines/common/tests/test_tf_util.py_kw.md": "4a781aaf883e9ea95fa94c3f222ee169fc4d107b50088e0279b5621aa83b3a74",
+    "baselines/common/tests/sub.md": "be53cd47ea7280142b1f615543fee43463947ec19cecb19385cea7b0f4af4c18",
+    "baselines/common/tests/test_cartpole.py_docs.md": "dd12327fb89f0b932e406648ac11473f7b66bf2c006b3c7b237dcaf3efb3a57b",
+    "baselines/common/tests/test_mnist.py_docs.md": "dcb3969dbbb53701af16ec0e50ad3c4de9d934ccf896fbd27408d5718e9ba1de",
+    "baselines/common/tests/__init__.py_docs.md": "c9b3c12c33a3d564eec1e0cab7c0aae07f494a8fc4983bbb6165aee5d3fd355c",
+    "baselines/common/tests/test_schedules.py_docs.md": "c4f2b80d7fc4cc41f7fa0cddabb5c20d04426bc6d7ab5cedeaec22d1221e2b41",
+    "baselines/common/tests/test_segment_tree.py_docs.md": "7f59b5e140314f9811e39bcf8079fb0e8d69991ab2bf986ab4a385ad91d161af",
+    "baselines/common/tests/test_env_after_learn.py_kw.md": "ec6fdaa1c017bea3813758ab606510dcfc136723c910817a289b42b5b5b3dc6e",
+    "baselines/common/tests/test_plot_util.py_docs.md": "85a4071dbdd27da69dcfa575c3b034f334a8fe221897c646eb95c8cefc19bc70",
+    "baselines/common/tests/test_with_mpi.py_kw.md": "dd5e405b8ad5caa80f82513ac836fc59dd4e2d97a6d1d47a5604e69f93c9e01c",
+    "baselines/common/tests/util.py_kw.md": "51c9a85feac0c8308c57b9c76e317a5ff872ddb96da6a290b628b2262610608b",
+    "baselines/common/tests/test_cartpole.py_kw.md": "e2edc1e96b0c70c75a22362e85100352ea79f277a83c904b5826605321ec3ce0",
+    "baselines/common/tests/test_schedules.py_kw.md": "e21ab2b945dd9be9d0a1afb1880b673551683a54462c4b1f55881a7660ffca51",
+    "baselines/common/tests/test_identity.py_docs.md": "148f933f657aa32d4d7dc4e853369a432b6c6844b8cb65ffee7d5fdcbaff85c7",
+    "baselines/common/tests/test_doc_examples.py_kw.md": "52b7fc045e86d08dd2b9276e854e01f4cf8064e2b6bb2f373780170fd7de845f",
+    "baselines/common/tests/test_fixed_sequence.py_kw.md": "84cb197afd8b05ef54f3ebb707653ece973bd26b7e95cc79fa0b28c68d5e07a0",
+    "baselines/common/tests/__init__.py_kw.md": "da4a6e82f4bc00fea763960495979ecb3151b689c85f774b54431dd49e5da23c",
+    "baselines/common/tests/test_plot_util.py_kw.md": "721ac77f8e4e47beba6515fc3ce8417650694220fdd576be334208eccf5fc27b",
+    "baselines/common/tests/envs/identity_env_test.py_kw.md": "e6cbc701bf606dca7d9e7382dac4ebc4ecc9492660f7e3e6d08ce14772f4e59a",
+    "baselines/common/tests/envs/mnist_env.py_docs.md": "0edeead35948bf03b6be3e68cee722c245b9408d842a796a344b3872f7dbef42",
+    "baselines/common/tests/envs/identity_env_test.py_docs.md": "4053699544ac12d9e667407eebcbb3d2d0da5c49732665dc67e3a3868e8d40a5",
+    "baselines/common/tests/envs/identity_env.py_docs.md": "616ff48196f396ed61f05561ccea1c011543c98c00842153c21dc5dc23f3ae6c",
+    "baselines/common/tests/envs/index.md": "1d610faa694ad2cce1211294aae1b6fcf9397b670b99bceaf13677a5568aa3cc",
+    "baselines/common/tests/envs/doc.md": "435614dd17351e27dee6b9b88cc27ff42fe8f57d56684ff701b9f8201f03662e",
+    "baselines/common/tests/envs/sub.md": "fc4863e296206659ec05746e3d797b1329d2f806e762a191433e4e9cd39aa35b",
+    "baselines/common/tests/envs/identity_env.py_kw.md": "3cf3fee4e0bc47088c86c4abe0facc3b6f206a3d65815c993106a32c3ba24694",
+    "baselines/common/tests/envs/fixed_sequence_env.py_kw.md": "9d1cca8da3bcf635a7470da14a6db327fa8695f47bf7e18fdeaa7a99ba3176db",
+    "baselines/common/tests/envs/__init__.py_docs.md": "c281b157e3ffd17a353a10c9154c692e5c3e7f2a6f4ca17ee0739603d5fc24ad",
+    "baselines/common/tests/envs/fixed_sequence_env.py_docs.md": "4e02d704a4c1e120731a40747d8959223ac8d93f0d3ce0e3ac157639c8f51070",
+    "baselines/common/tests/envs/mnist_env.py_kw.md": "2d741c826b32139a723a264c3160e04793d765f69c320ac4182f4f47665f57a0",
+    "baselines/common/tests/envs/__init__.py_kw.md": "a0e9a836f05a75b3e23bc9aefd128bbb720d65cf34868a220147791ab289f768",
+    "baselines/her/her.py_kw.md": "e67d6785ebf8bfa00b81cd0b62258888efc5300f583e590197a17e76e6cf052b",
+    "baselines/her/util.py_docs.md": "72732d3108651bba2f5eeb59a51d67cf3fea5bd31dce85f45235a5d2fe21de01",
+    "baselines/her/replay_buffer.py_kw.md": "fa9a4b22ccc060bfa03698bac4808a2672d150a5a76cf0e590fce5e200049c8a",
+    "baselines/her/index.md": "5601ceadb49669aab56188407d547096923ad7cfd3e0cbd6b42139a91e7b1cb9",
+    "baselines/her/doc.md": "44e580fcedee0925ed571e2336d12444d707f925d43676176c794ab077a7f75e",
+    "baselines/her/ddpg.py_kw.md": "dbe6454114bac2f516150c5d7a8b517a4883293d1e12a550173efe428ca4a13a",
+    "baselines/her/rollout.py_kw.md": "5bd390aab011a63c2b8fff8fea47b99b13ef95852d8cf39f7655604c2752459c",
+    "baselines/her/normalizer.py_kw.md": "a7e2ca3b7a6cc9a5de2e7d5a437ee5abae9e4cfc20aa419888bbc928fce7ab84",
+    "baselines/her/normalizer.py_docs.md": "c6be35c1ad51deacaaa748f6f3ee54a663ffad3abaad8af696de676289ebdb99",
+    "baselines/her/her.py_docs.md": "c11f15281b2f5e6f65c67f29d713c20dc6f6dcb47a6a573444929e120d4b50c7",
+    "baselines/her/ddpg.py_docs.md": "8edd9931a368dee1cb74f9519915a19d89bfac7752e4f0caa5aa5cea5b04af0e",
+    "baselines/her/sub.md": "2227e56f0baba669bd99124b9aca7d4b74b4d996f81a47eba26f6a7d6c7413ea",
+    "baselines/her/README.md_docs.md": "f6200549e13fb82b2ec5ad1828e813b5b3174492d5eeec498cacd71fd74f5b4c",
+    "baselines/her/__init__.py_docs.md": "cd6f01f68439e257a4d94345ad937a844da2516ea97132d1b1085b495eed1442",
+    "baselines/her/util.py_kw.md": "63b96f8ba1e946bcb859b51067cb69114af63c9275d56acebc94df4e390d42b5",
+    "baselines/her/her_sampler.py_kw.md": "5667c396aacac4508d59ef36898c5018b40012ce7694c2d32b138f6e5482184a",
+    "baselines/her/actor_critic.py_docs.md": "1608d8c5ba52b4eb8c032875ffb3fe41d72e904b87c2335f7c293d54e0d4e697",
+    "baselines/her/her_sampler.py_docs.md": "ab205f4119dce9431f55b0989f3abbccefc41f5dd0b0719068277d28ca1a8d9b",
+    "baselines/her/replay_buffer.py_docs.md": "35a712f2ee18c7803ddd640c816e9e1239d8edf9a75e49302ac8467d784ae5f5",
+    "baselines/her/__init__.py_kw.md": "32cafe66abb897e6f09df5f05668e646ceae59c6123acc8217a0a2f5345384b3",
+    "baselines/her/README.md_kw.md": "8c6272a6dbb10c66e09107ca622c45c715ce035a19097d3d0e37d1b2f5891e15",
+    "baselines/her/rollout.py_docs.md": "d24d8dfb1c397d4187e5323beeb0a332a6a20bf90901fe1da13e3d4227d51770",
+    "baselines/her/actor_critic.py_kw.md": "a320519153174942e23728a96154eb79086c27b17fcd29580044e37df4c75829",
+    "baselines/her/experiment/index.md": "13340b96c2a5126631b78267d18010aeeb08c4b49dfc32774008f2ce8d10506b",
+    "baselines/her/experiment/doc.md": "6f2fffc3d3452e2b19d74b0c750bc4bf548c03f7467562cf65037a0d4e8d0ef6",
+    "baselines/her/experiment/config.py_kw.md": "9a2fb5a9e6934ed9ba8b2de97d442d3247055f9b925252a2dafc52a988510b44",
+    "baselines/her/experiment/plot.py_docs.md": "4f268db2c1db8c3b46802ff6edadd3b4843da42f75451e8138e57ed989e78bbd",
+    "baselines/her/experiment/plot.py_kw.md": "09dcd1d1d244bf51a721fe27db0f0a6b38a0a36ca10df0755f34b3921c5a8e1a",
+    "baselines/her/experiment/sub.md": "2e496fb39eaeec9b2bc5139aeeb1efb017ba968f205a7eca5945dfa30104c42f",
+    "baselines/her/experiment/__init__.py_docs.md": "9081a6ffe0e7287d38396fc3c1967ddb2d8d46c4a1001181e3502c333d60aeaa",
+    "baselines/her/experiment/play.py_docs.md": "f7c899f2dd29fdd20090369be4abac2d748e43e2afad016f8d14ec3f6e105f36",
+    "baselines/her/experiment/play.py_kw.md": "0c94270fb7f9501ba14dd3baabbef82653db6b1374779d3bcc10438eac63f431",
+    "baselines/her/experiment/config.py_docs.md": "3053f445781ab301c30464d6722836d8816a7cedac25eddb65b8b27e0f0d986a",
+    "baselines/her/experiment/__init__.py_kw.md": "bf6810a847ba84c027605987162bf54af465a91807bfd539fe21f4e360cf4588",
+    "baselines/her/experiment/data_generation/index.md": "d96ce7bcb408bee4370dd8a09265370604ec962d86a8b1c209786e598606bfde",
+    "baselines/her/experiment/data_generation/doc.md": "92f04596eb4af73ea6732746f8634ab68e2d48b92d4f291fa86e8b6cde685d81",
+    "baselines/her/experiment/data_generation/fetch_data_generation.py_docs.md": "2cf70af99a1d90ec814f4fa61703a80dae896a824016e4983e420e3844036787",
+    "baselines/her/experiment/data_generation/fetch_data_generation.py_kw.md": "c5c167f2f53805030f0c53e715a7022528f3e92602b98d97d1e191992922e7f9",
+    "baselines/her/experiment/data_generation/sub.md": "088c201b4f25d472cb9d93a4cc9677001c12db77f303ff84bebbb79b76de72e2",
+    "baselines/bench/index.md": "ac1fa2c596b4693ee6e3aa752b32b633a5be774fe60ecb8436dff8e24355591d",
+    "baselines/bench/monitor.py_kw.md": "42d70708e9f4774a9f55b9d47af9d3e7e739d21f709c7092ddeb24ad55ae110d",
+    "baselines/bench/doc.md": "0da0a88dfe3b0c180a16c52421cc84c9b1c96b09d0dc3e2814570af9a83522bf",
+    "baselines/bench/benchmarks.py_kw.md": "30b84d1cd39fc1d2e419e57fe2f67ad4beb049b2d8b94e21d8b7ba37a635069a",
+    "baselines/bench/sub.md": "925a2c4969aa3dbd9c31c02e0f0f37e0c26c489b189027222eb25f25fbd767b2",
+    "baselines/bench/__init__.py_docs.md": "42ff5b1242c77a1ceec876f429b70e730cee5571a51c447e593e6a32de336a71",
+    "baselines/bench/test_monitor.py_kw.md": "a0920853ab101ec7678ab94464d5a7da69a8bd7f5ae886d02b7ca168995457e0",
+    "baselines/bench/test_monitor.py_docs.md": "94c07d34789f7ceb5be081efcac09cb83fe9fd6d7e1473698540a2d0a547fbd4",
+    "baselines/bench/monitor.py_docs.md": "4d69fbb210fb4836130760099d6021418803f1a8200ec0260eebf43b75341bb9",
+    "baselines/bench/benchmarks.py_docs.md": "948ad4bc35a886c3199bdc6fb0519c0d2412dd2ec798dc0521a711b7ec0e6222",
+    "baselines/bench/__init__.py_kw.md": "63bc45f2d2cfe15021fc33cc949ceae5b530616111b4b0cca19ca9a2f363d5e5",
+    "baselines/acktr/utils.py_docs.md": "82a9b9eba9261f33fbe28fb030a98dccdefa61750d41f2ba6c40dcd66d124197",
+    "baselines/acktr/kfac.py_docs.md": "ca98a6ec36b9eb308737da3066b020f3f6ac68a69c23fca3c08bb2011b266390",
+    "baselines/acktr/utils.py_kw.md": "00b4750e8c57b7f7a66115d66f9d112fa5448eef0cb40fbd2a005014d58f2c11",
+    "baselines/acktr/index.md": "39005ab453be8a8b734579d30968533f757a0b22a8210fae6afd1844a840e300",
+    "baselines/acktr/kfac.py_kw.md": "f6ac96c841a2fbd42cb17bb9a50ea532a5f1f82701d1fdc199eb7da7a8499f56",
+    "baselines/acktr/doc.md": "b9849368e77a341c1357d613e2a7142d5ffb01bb47df09d05f1602705805cf1e",
+    "baselines/acktr/kfac_utils.py_docs.md": "3509e2788bffb1136502829788f4d55e93992e9e5c5331078e8063cbd57cdd6d",
+    "baselines/acktr/kfac_utils.py_kw.md": "b886604efc40d7ac3ef5aa6283ed237e94ea8d5196c148a8c8e2012422b802a1",
+    "baselines/acktr/sub.md": "469ca9d9520248f59458cae8f4218dd7148633fb7fd118198979cf440df528d6",
+    "baselines/acktr/acktr.py_kw.md": "0900dc3cdd973dadc73fc650d29461bfd4411384e0e31bf4dfb6c656287a2caa",
+    "baselines/acktr/README.md_docs.md": "b64b8009cccac638a3b066cf7ada81bffd719564300c1fdfba2bc57b4995d887",
+    "baselines/acktr/defaults.py_docs.md": "765202b1d7b1cec7e38a7bd403582087b0439c3ec34a8de84de425395369d94b",
+    "baselines/acktr/__init__.py_docs.md": "0cebfb9341881d05c6cc9ff3f499d5d6a17064ec080b615d97d92fc40858ce8b",
+    "baselines/acktr/acktr.py_docs.md": "b574a573d596a26a0d9fd03fca3c4793dca47d1ff0bc1ea0ef00154c6e18c646",
+    "baselines/acktr/defaults.py_kw.md": "84fce95319d318d729f9c5e3fed3981b3c7c09cf2761c4bd4b12f0db4322fc47",
+    "baselines/acktr/__init__.py_kw.md": "6569054d667a15fa05af5bdacd55db5329ab1670ab3ad443491c05eda4284ac5",
+    "baselines/acktr/README.md_kw.md": "5dbdcddcb5072ca314527f49118090ef14a58267478c8b8a290ea3e2a7474968",
+    "baselines/ppo1/pposgd_simple.py_docs.md": "5bdd5105c460a44446533d4f8f61930823a5e939b48fa4bc7b2455bbb095d8d2",
+    "baselines/ppo1/run_robotics.py_docs.md": "3f485bd99c736e04695e712e5222d0ff81134535de3aede7c8d7d9ce632ebb09",
+    "baselines/ppo1/cnn_policy.py_docs.md": "67510229c3675b60fa970157246623b50645d2aa6d4e2f256aebe380bd6ae564",
+    "baselines/ppo1/index.md": "8dc0ece31cc81384316375eeae31b5dda49beaf953559965e4ef68b4fb523d61",
+    "baselines/ppo1/run_robotics.py_kw.md": "8637fce61c594e98d189b1d62e73443a4391bc144922f5c6747355d875ccb22b",
+    "baselines/ppo1/doc.md": "580f6a2a64fef3fae779bebb39f429c947082ab9498d39b3e1761e9552ae2c16",
+    "baselines/ppo1/run_atari.py_kw.md": "2db2b6c025fa624507a3ba2bd34e9101ac6ecc0ad08a82129aa3853b5d240fb7",
+    "baselines/ppo1/pposgd_simple.py_kw.md": "4d9d1f1f0b02083723f7da29c0cbe3c70eec1b94801f4da8a502ff9c0a7b6f98",
+    "baselines/ppo1/sub.md": "23a088ad3c78ec57b6018d0e7d0334d03f94bf328a3e41b8fa6fbf6bb38e1007",
+    "baselines/ppo1/run_mujoco.py_docs.md": "dd76509a4304fcd4c05edf6de16de5fbc4bc5da3b79393a61ac5ac1c27dbc747",
+    "baselines/ppo1/cnn_policy.py_kw.md": "803522c205c95c832bed9b3f0e9502dde4662ce91e1369c89ab4d0fac5771dce",
+    "baselines/ppo1/run_mujoco.py_kw.md": "fd5a4b94f3e5b3dafaf32a9b172bb004d034899fec53e7d2cd8a3b30f747c5f8",
+    "baselines/ppo1/README.md_docs.md": "817f6c789fc24ceaa918bef814052e92f9228118a546f2f67ba7a28470321105",
+    "baselines/ppo1/__init__.py_docs.md": "933f54d196fe374aa463d820ff06e210273affc8e6ae446d22a762911af6697e",
+    "baselines/ppo1/run_atari.py_docs.md": "fc513c1e08092a485c803d796ea1408f1d8b6ead8711889c4612964c3db5ed2f",
+    "baselines/ppo1/mlp_policy.py_docs.md": "e60641a38dadcd74a2b203d0d51a2c060c8a873f7983d9d0fe8c724c83e015cd",
+    "baselines/ppo1/mlp_policy.py_kw.md": "0c3e3a4b294d44071e19f731a6411a59e535c15b38f3ae42229ce5db735db693",
+    "baselines/ppo1/run_humanoid.py_docs.md": "021a7ab538e8a48a22f8c2402b7d3c6e211d2869f7ed55c36e6e2214d7eb448b",
+    "baselines/ppo1/run_humanoid.py_kw.md": "8a2f1548fd53bcbf723c5467a9568f02b46fd315ae722b1359efab7cbfd45966",
+    "baselines/ppo1/__init__.py_kw.md": "8cca91a99e6bd5c5ee061e8716c6b0308b39686c209dec78f90f31dd02ceb7d4",
+    "baselines/ppo1/README.md_kw.md": "3f68a2386d09d114e48559735081f960272090803bc8a5922672ea246479dd33",
+    "baselines/a2c/runner.py_kw.md": "51087203dadda37fe243e589a8917d56ba2b11dc41194f018f6cd612dc61f951",
+    "baselines/a2c/utils.py_docs.md": "c733b8a2d5de4774ae9e86fa4c93101e97b9f73e4a4b864b5457bd4c3986836f",
+    "baselines/a2c/utils.py_kw.md": "d5e9da6a5497eccff19629b8112fe42eec46e9c9487d3850dd27e04eba31668e",
+    "baselines/a2c/index.md": "598bf6e70549b511728fee832955ec45b7257ff5a5da958fd5bf605346f33c7a",
+    "baselines/a2c/doc.md": "34f5a16fcee87076625eeac5658e42017164650211f0212935a2966c09ac1abb",
+    "baselines/a2c/a2c.py_kw.md": "3fb91e701862a7368656f09aa6a74e1061a99fc88c8364019fb54e59d2624f5e",
+    "baselines/a2c/runner.py_docs.md": "cbc48e008745dfaabf57458f5d8ceb2717651602e18919555b6c3dd5a34d50c3",
+    "baselines/a2c/a2c.py_docs.md": "84dfb35423035acf4e74c8a62f5a05cde2230bd1884ffdcedba1e6472f298b74",
+    "baselines/a2c/sub.md": "fa72eb63f020ee05cf7dc68dc9991bf71b3470a218da067006ac2f50dd059d6a",
+    "baselines/a2c/README.md_docs.md": "dba0514a9ec647cda66e0d613f23a8596fbe37276e9c22b37aaefcd80a04e53d",
+    "baselines/a2c/__init__.py_docs.md": "5560d1a09376d4807575a48f13caec3d32bd0e4e0059dc85df575a13c97a137c",
+    "baselines/a2c/__init__.py_kw.md": "706aaa1593e047f7490d3ed62f6425cacf8b1e599fe5cbaa84c90a65fa540b71",
+    "baselines/a2c/README.md_kw.md": "787c8759ae893cb80eac8a3a380a7da7caad7d728cdff6036854f1589b033059",
+    "baselines/gail/statistics.py_kw.md": "36085263eae797af2b541dacf364392ae958095bdbc2a82e6e6d1fbcac11506a",
+    "baselines/gail/behavior_clone.py_kw.md": "8af20aa163863ab1e1c826567185ad6249daa794b9f44813b44fee13fa1497dc",
+    "baselines/gail/index.md": "b13bad69421062d283156275b084a03c6fc363362fab9851eeabff3447c2c0b5",
+    "baselines/gail/gail-eval.py_kw.md": "407ca3c333df89faf1eda77fdbe74df993c498ffb6b8424f91654b21611c2c44",
+    "baselines/gail/doc.md": "f8c6e7229b615aae3029e00a86b4f937dc80e9908237c44bd7a990bbbfa07780",
+    "baselines/gail/statistics.py_docs.md": "c0b50a108968dc8fdad75eef600c700e23ee9548080932981b6fa007d166bbb7",
+    "baselines/gail/adversary.py_kw.md": "9886d30c5afa1f7d6ce5912216262fd02b1831f8d1edb9ed76a0c5daaca2810f",
+    "baselines/gail/trpo_mpi.py_docs.md": "c791e267b9dc7e2b5e3b98660b5d8655adbd82932ecc848e5359eb63368f8b35",
+    "baselines/gail/gail-eval.py_docs.md": "29db21f5b363f8748a0bc613d6445de43156a900612ed322157ac6dd25141c39",
+    "baselines/gail/sub.md": "aeb5922bedad23704a31bbe46a9a5efb9b5a26d1496f018164a694f3d2926458",
+    "baselines/gail/run_mujoco.py_docs.md": "66d9a10e327d310f973d2ed49332568bba5e41952514ffffa7e5863252b0ada9",
+    "baselines/gail/run_mujoco.py_kw.md": "0c3fb2e8c8154c929e3f69863c0d0e793749950c989f9a25f885debd8a314afa",
+    "baselines/gail/trpo_mpi.py_kw.md": "17a3eb70fbde2d0f9512630823782ac21ab705e701fdee406e66178604eda1ca",
+    "baselines/gail/README.md_docs.md": "a11277b6f2e7320b34435120ee387e066387a9a3f7432ba4f08dee8a201c9368",
+    "baselines/gail/__init__.py_docs.md": "a420dc301d82ec2589a131060d14f07ade10d68a96f37a0af411cef965d1583e",
+    "baselines/gail/adversary.py_docs.md": "e9b2dcc2cc565847dab79e041e0f417727c1b039905a86715ce75517ddb94b81",
+    "baselines/gail/behavior_clone.py_docs.md": "516c8ea6658c52b02901ce6dd3c9e3c656d36276fb0c43e9fd3518fc4400a9ce",
+    "baselines/gail/mlp_policy.py_docs.md": "b574a8a60cf05b0a7d602a291dd13cc829f88015ff65463bc0cfcc8c9eac7540",
+    "baselines/gail/mlp_policy.py_kw.md": "e5821f0df436e8ab875ba879fc2f703de310845224b0bad0026a95709d612dbf",
+    "baselines/gail/__init__.py_kw.md": "868720a7e9205843c1ec5e1c435c0c29b3759d46940db55d7c80514622f152bb",
+    "baselines/gail/README.md_kw.md": "da61097d83b81cdb9cbc23829927f00c0a9d479ffdf4e58e6bc6b981ad532486",
+    "baselines/gail/result/gail-result.md_kw.md": "93e5af5f8a21a3fa4d1fa7fbda93bd3525e7c85dbd42ef727b7cb0b1036e7eb7",
+    "baselines/gail/result/index.md": "e9de8e08b85f405d9e656ceb75f8e237dd3edccf74e21d7223c96cff4bbea985",
+    "baselines/gail/result/doc.md": "b4f35964304a0252de754122e8c33884a281be67756172e0d6db681f32571245",
+    "baselines/gail/result/gail-result.md_docs.md": "4246f3d4a432b35571f47130b2a1fc383842512cefcaf67df26f9d1cb6bcd6c4",
+    "baselines/gail/result/sub.md": "26cc92a3064fc9f887bea857a5a4b5117695a49283aeceefb515d7e5201cb79f",
+    "baselines/gail/dataset/index.md": "04636539fd279a1a01b76e9198f7242bd9939fe38f792cbbfdb4326b084aaf6b",
+    "baselines/gail/dataset/doc.md": "23bd3706a8039414315995a451d0929f4b1f5a3ca8c33a9f1044abba645721a2",
+    "baselines/gail/dataset/sub.md": "017c0d5f25ad943129b99385e36928e01446f6d17d924ba638ca88ff9528e31e",
+    "baselines/gail/dataset/__init__.py_docs.md": "74281e6d646a286fae1d5837a17d73026f22f1f55dccae006b7d29a347de23a7",
+    "baselines/gail/dataset/mujoco_dset.py_kw.md": "b96daa3b21d0ff5d285e8b84da069fea6858ed4ebaf1430c953ccdd38c6358b7",
+    "baselines/gail/dataset/mujoco_dset.py_docs.md": "5418cf10ca9628f2427d8f4c434db0d86d20559dcc260180c6d869fc7dd472b7",
+    "baselines/gail/dataset/__init__.py_kw.md": "d045ce3c54aa47b91a2d3090348e038f74d83779a9a12756d45420427688baa1",
+    "baselines/trpo_mpi/index.md": "7cb9efb5f304b8365d8ff60fa36fff50a1cb4c8d2ae31c217a3084d770abb768",
+    "baselines/trpo_mpi/doc.md": "5d9494db231dce0c43bc19aabcfe20c882201d9caee14e47b840a366a06388de",
+    "baselines/trpo_mpi/trpo_mpi.py_docs.md": "5bf3d5bffb2ef6e7207180fadb9f4bacb321078e98cf86f075ad279b12804fb0",
+    "baselines/trpo_mpi/sub.md": "913e51e93afd05fdac1544214a1221aa13ae960b7d499365fba2f14a52bdfc9c",
+    "baselines/trpo_mpi/trpo_mpi.py_kw.md": "af1110d7214a8e319ee5d26ade617a56c6958db98c05a355e5722cbfc9377179",
+    "baselines/trpo_mpi/README.md_docs.md": "848a3d81fa870e28375549e58f197eef67faceb03ac179ee8fd3785934dec299",
+    "baselines/trpo_mpi/defaults.py_docs.md": "f04a8d41cacc1d6a44c0b695704b7c2ddf9d406db6fc5e6a36885b14bcbcac20",
+    "baselines/trpo_mpi/__init__.py_docs.md": "bc8eb1c9bd49248510beba8742250bdbb58f486ecca98b14cd12b6bfd758678a",
+    "baselines/trpo_mpi/defaults.py_kw.md": "7f70afcf0c9746f443c0a46b85dea3732b674c7e320e60bbc348e6c0367f7170",
+    "baselines/trpo_mpi/__init__.py_kw.md": "efbdcae85e6c910a9f3630e9cc11c8d8fd099901ea02811efb10318661fb8379",
+    "baselines/trpo_mpi/README.md_kw.md": "7c3fc2268ae2c91c4dab13962647b849581d7ad7bbd8d1f7fc7a5303c8cd91e3"
+  }
+}
